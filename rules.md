@@ -96,7 +96,7 @@ Alanlar her kartta bu sırayla yazılır (2 boşluk girinti, UTF-8, `\u` kaçı�
 | `date` | string | **Sadece Notizen kartlarında.** Dersin tarihi, `YYYY-MM-DD`. Uygulamadaki tarih filtresi buradan oluşur. |
 | `chapter` | number | **Sadece Buch kartlarında**, `date` yerine. Kapitel numarası, pozitif tam sayı (`"Kapitel 3"` değil `3`). Uygulamadaki Kapitel filtresi buradan oluşur. |
 | `word` | string | Sözlük biçimi, artikelsiz. Bkz. bölüm 3. |
-| `type` | string | `noun`, `verb`, `adjective`, `adverb`, `phrase` değerlerinden biri. Bkz. bölüm 3.6. |
+| `type` | string | `noun`, `verb`, `adjective`, `adverb`, `phrase`, `conjunction`, `preposition` değerlerinden biri. Bkz. bölüm 3.6. |
 | `article` | string \| null | Sadece isimlerde: `der`, `die`, `das`. Diğer türlerde `null`. Kartın rengi buna göre belirlenir. |
 | `plural` | string \| null | Sadece isimlerde, **artikelsiz** çoğul (uygulama başına "die" ekler). Çoğulu yoksa veya kullanılmıyorsa `null`. |
 | `reflexive` | boolean | Fiil "sich" ile kullanılıyorsa `true`, diğer her durumda `false`. |
@@ -173,8 +173,9 @@ Dosyanın üst kısmındaki `version` ve `language` alanlarına dokunma.
 - Kalıplarda `forms` alanı yazılmaz.
 
 ### 3.6 Diğer türler
-- Uygulama şu an yalnızca `noun`, `verb`, `adjective`, `adverb`, `phrase` türlerini tanır.
-- Edat, bağlaç gibi başka bir tür gerekirse yeni bir `type` değeri uydurma. Kullanıcıya sor, gerekirse `index.html` içindeki `TYPE_LABELS` listesi de güncellenir.
+- Bağlaçlar (`obwohl`) `type: "conjunction"`, edatlar (`einschließlich`) `type: "preposition"` olarak yazılır. Edatın aldığı hal `note` alanına yazılır: `"einschließlich + Gen."`.
+- Uygulama yalnızca `noun`, `verb`, `adjective`, `adverb`, `phrase`, `conjunction`, `preposition` türlerini tanır.
+- Başka bir tür gerekirse yeni bir `type` değeri uydurma. Kullanıcıya sor, gerekirse `index.html` içindeki `TYPE_LABELS` listesi de güncellenir.
 
 ### 3.7 Anlamlar (`meaning`)
 - `de`: Basit, B1–B2 seviyesinde, kısa bir Almanca açıklama. Kelimenin kendisini açıklamanın içinde tekrar etme.

@@ -12,7 +12,7 @@ from pathlib import Path
 CARDS = Path(__file__).with_name("cards.json")
 VERBS = Path(__file__).with_name("verbs.json")
 LANGS = ["de", "tr", "en", "uk", "ar", "it"]
-TYPES = {"noun", "verb", "adjective", "adverb", "phrase"}
+TYPES = {"noun", "verb", "adjective", "adverb", "phrase", "conjunction", "preposition"}
 SOURCES = {"notes", "book"}
 
 

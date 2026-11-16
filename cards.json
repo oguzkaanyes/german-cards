@@ -19434,6 +19434,3191 @@
         "it": "Nella lettera di candidatura dovrebbe esporre la Sua motivazione."
       },
       "note": "jemandem (Dat.) etwas (Akk.) darlegen; oft: Gründe / die Motivation darlegen"
+    },
+    {
+      "id": "verguenstigung",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Vergünstigung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Vergünstigungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Vorteil, z. B. ein niedrigerer Preis, den bestimmte Personen bekommen",
+        "tr": "indirim, ayrıcalık, avantaj",
+        "en": "discount, concession, benefit",
+        "uk": "пільга, знижка",
+        "ar": "تخفيض، امتياز",
+        "it": "agevolazione, sconto"
+      },
+      "synonyms": [
+        "die Ermäßigung",
+        "der Rabatt"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Mitarbeiter erhalten Vergünstigungen beim Kauf von Firmenprodukten.",
+        "tr": "Çalışanlar şirket ürünlerini alırken indirim alırlar.",
+        "en": "Employees receive discounts when buying company products.",
+        "uk": "Працівники отримують пільги при купівлі продукції компанії.",
+        "ar": "يحصل الموظفون على تخفيضات عند شراء منتجات الشركة.",
+        "it": "I dipendenti ricevono agevolazioni sull'acquisto dei prodotti aziendali."
+      },
+      "note": null
+    },
+    {
+      "id": "anmerkung",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Anmerkung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Anmerkungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine kurze Bemerkung oder Notiz zu einem Thema oder Text",
+        "tr": "not, açıklama, yorum",
+        "en": "remark, note, comment",
+        "uk": "примітка, зауваження",
+        "ar": "ملاحظة، تعليق",
+        "it": "osservazione, nota"
+      },
+      "synonyms": [
+        "die Bemerkung",
+        "der Hinweis"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Haben Sie noch Anmerkungen zu meinem Bericht?",
+        "tr": "Raporumla ilgili başka notlarınız var mı?",
+        "en": "Do you have any further remarks on my report?",
+        "uk": "У вас є ще зауваження до мого звіту?",
+        "ar": "هل لديكم ملاحظات أخرى على تقريري؟",
+        "it": "Ha ancora osservazioni sulla mia relazione?"
+      },
+      "note": "eine Anmerkung zu etwas (Dat.) machen"
+    },
+    {
+      "id": "altersvorsorge",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Altersvorsorge",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Geld, das man spart oder einzahlt, um im Alter versorgt zu sein",
+        "tr": "emeklilik birikimi, yaşlılık güvencesi",
+        "en": "retirement provision, pension planning",
+        "uk": "пенсійне забезпечення",
+        "ar": "الادخار للتقاعد، التأمين للشيخوخة",
+        "it": "previdenza per la vecchiaia"
+      },
+      "synonyms": [
+        "die Rente",
+        "die Pension"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Viele junge Leute denken zu spät an ihre Altersvorsorge.",
+        "tr": "Birçok genç emeklilik birikimini çok geç düşünüyor.",
+        "en": "Many young people think about their retirement provision too late.",
+        "uk": "Багато молодих людей занадто пізно думають про пенсійне забезпечення.",
+        "ar": "يفكر كثير من الشباب في الادخار للتقاعد في وقت متأخر جدًا.",
+        "it": "Molti giovani pensano troppo tardi alla previdenza per la vecchiaia."
+      },
+      "note": null
+    },
+    {
+      "id": "wohlwollend",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "wohlwollend",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Freundlich und mit guter Absicht gegenüber jemandem",
+        "tr": "iyi niyetli, hayırhah, olumlu",
+        "en": "benevolent, favourable, well-meaning",
+        "uk": "доброзичливий",
+        "ar": "خيّر، وديّ، حسن النية",
+        "it": "benevolo"
+      },
+      "synonyms": [
+        "freundlich",
+        "wohlgesinnt"
+      ],
+      "antonyms": [
+        "feindselig",
+        "missgünstig"
+      ],
+      "example": {
+        "de": "Das Arbeitszeugnis ist sehr wohlwollend formuliert.",
+        "tr": "İş referans belgesi çok olumlu bir dille yazılmış.",
+        "en": "The job reference is worded very favourably.",
+        "uk": "Характеристику з роботи сформульовано дуже доброзичливо.",
+        "ar": "صيغت شهادة العمل بأسلوب إيجابي جدًا.",
+        "it": "Il certificato di lavoro è formulato in modo molto benevolo."
+      },
+      "note": "Partizip I von „wohlwollen“; jemandem (Dat.) gegenüber wohlwollend sein"
+    },
+    {
+      "id": "herstellung",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Herstellung",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Das Produzieren von Waren",
+        "tr": "üretim, imalat",
+        "en": "production, manufacture",
+        "uk": "виробництво, виготовлення",
+        "ar": "تصنيع، إنتاج",
+        "it": "produzione, fabbricazione"
+      },
+      "synonyms": [
+        "die Produktion",
+        "die Fertigung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Herstellung der Teile erfolgt in Polen.",
+        "tr": "Parçaların üretimi Polonya'da yapılıyor.",
+        "en": "The parts are manufactured in Poland.",
+        "uk": "Виробництво деталей здійснюється в Польщі.",
+        "ar": "يتم تصنيع القطع في بولندا.",
+        "it": "La produzione dei pezzi avviene in Polonia."
+      },
+      "note": null
+    },
+    {
+      "id": "steuern",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "steuern",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "steuert",
+        "praeteritum": "steuerte",
+        "perfekt": "hat gesteuert"
+      },
+      "meaning": {
+        "de": "Die Richtung oder den Ablauf von etwas bestimmen und kontrollieren",
+        "tr": "yönetmek, kumanda etmek, yönlendirmek",
+        "en": "to steer, to control",
+        "uk": "керувати, спрямовувати",
+        "ar": "يوجّه، يتحكّم في",
+        "it": "guidare, controllare, pilotare"
+      },
+      "synonyms": [
+        "lenken",
+        "kontrollieren"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Produktion wird zentral von einem Computer gesteuert.",
+        "tr": "Üretim merkezi olarak bir bilgisayar tarafından yönetiliyor.",
+        "en": "Production is controlled centrally by a computer.",
+        "uk": "Виробництвом централізовано керує комп'ютер.",
+        "ar": "يتم التحكم في الإنتاج مركزيًا بواسطة حاسوب.",
+        "it": "La produzione è controllata centralmente da un computer."
+      },
+      "note": "etwas (Akk.) steuern"
+    },
+    {
+      "id": "gut",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Gut",
+      "type": "noun",
+      "article": "das",
+      "plural": "Güter",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Ware oder ein Produkt, das gehandelt oder transportiert wird (meist im Plural)",
+        "tr": "mal, emtia, ürün",
+        "en": "good(s), commodity",
+        "uk": "товар, благо",
+        "ar": "سلعة، بضاعة",
+        "it": "bene, merce"
+      },
+      "synonyms": [
+        "die Ware",
+        "das Produkt"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Firma transportiert Güter in ganz Europa.",
+        "tr": "Firma tüm Avrupa'da mal taşıyor.",
+        "en": "The company transports goods throughout Europe.",
+        "uk": "Компанія перевозить товари по всій Європі.",
+        "ar": "تنقل الشركة البضائع في جميع أنحاء أوروبا.",
+        "it": "L'azienda trasporta merci in tutta Europa."
+      },
+      "note": "meist Plural: die Güter (Dat. Pl.: den Gütern); auch: das Gut = Landgut"
+    },
+    {
+      "id": "lagerung",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Lagerung",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Das Aufbewahren von Waren an einem bestimmten Ort",
+        "tr": "depolama, saklama",
+        "en": "storage",
+        "uk": "зберігання, складування",
+        "ar": "تخزين",
+        "it": "stoccaggio, conservazione"
+      },
+      "synonyms": [
+        "die Aufbewahrung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Für die Lagerung der Lebensmittel brauchen wir einen kühlen Raum.",
+        "tr": "Gıdaların depolanması için serin bir odaya ihtiyacımız var.",
+        "en": "We need a cool room for storing the food.",
+        "uk": "Для зберігання продуктів нам потрібне прохолодне приміщення.",
+        "ar": "نحتاج إلى غرفة باردة لتخزين المواد الغذائية.",
+        "it": "Per la conservazione degli alimenti abbiamo bisogno di un locale fresco."
+      },
+      "note": null
+    },
+    {
+      "id": "versand",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Versand",
+      "type": "noun",
+      "article": "der",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Das Verschicken von Waren an Kunden; auch die Abteilung, die das macht",
+        "tr": "sevkiyat, gönderim, kargo",
+        "en": "shipping, dispatch",
+        "uk": "відправлення, доставка",
+        "ar": "شحن، إرسال",
+        "it": "spedizione"
+      },
+      "synonyms": [
+        "die Lieferung",
+        "die Zustellung"
+      ],
+      "antonyms": [
+        "der Empfang"
+      ],
+      "example": {
+        "de": "Der Versand erfolgt innerhalb von zwei Werktagen.",
+        "tr": "Gönderim iki iş günü içinde yapılır.",
+        "en": "Shipping takes place within two working days.",
+        "uk": "Відправлення здійснюється протягом двох робочих днів.",
+        "ar": "يتم الشحن خلال يومي عمل.",
+        "it": "La spedizione avviene entro due giorni lavorativi."
+      },
+      "note": null
+    },
+    {
+      "id": "obwohl",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "obwohl",
+      "type": "conjunction",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Leitet einen Nebensatz ein, der einen Gegensatz ausdrückt",
+        "tr": "-e rağmen, -diği halde",
+        "en": "although, even though",
+        "uk": "хоча",
+        "ar": "على الرغم من أنّ",
+        "it": "sebbene, anche se"
+      },
+      "synonyms": [
+        "obgleich",
+        "wenngleich"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Obwohl er krank war, ist er zur Arbeit gegangen.",
+        "tr": "Hasta olmasına rağmen işe gitti.",
+        "en": "Although he was ill, he went to work.",
+        "uk": "Хоча він був хворий, він пішов на роботу.",
+        "ar": "على الرغم من أنه كان مريضًا، ذهب إلى العمل.",
+        "it": "Sebbene fosse malato, è andato al lavoro."
+      },
+      "note": "Nebensatz: Verb am Ende (…, obwohl es regnet.)"
+    },
+    {
+      "id": "gelangen",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "gelangen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "gelangt",
+        "praeteritum": "gelangte",
+        "perfekt": "ist gelangt"
+      },
+      "meaning": {
+        "de": "Ein Ziel oder einen Ort erreichen",
+        "tr": "ulaşmak, varmak",
+        "en": "to reach, to get to",
+        "uk": "потрапляти, досягати",
+        "ar": "يصل إلى",
+        "it": "giungere, arrivare"
+      },
+      "synonyms": [
+        "erreichen",
+        "ankommen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Wie gelangen die Waren zum Kunden?",
+        "tr": "Mallar müşteriye nasıl ulaşıyor?",
+        "en": "How do the goods get to the customer?",
+        "uk": "Як товари потрапляють до клієнта?",
+        "ar": "كيف تصل البضائع إلى الزبون؟",
+        "it": "Come arrivano le merci al cliente?"
+      },
+      "note": "an/in/zu etwas (Akk./Dat.) gelangen; zu einer Erkenntnis gelangen"
+    },
+    {
+      "id": "vertrieb",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Vertrieb",
+      "type": "noun",
+      "article": "der",
+      "plural": "Vertriebe",
+      "reflexive": false,
+      "meaning": {
+        "de": "Der Verkauf von Waren; auch die Abteilung, die für den Verkauf zuständig ist",
+        "tr": "satış, dağıtım (departmanı)",
+        "en": "sales, distribution",
+        "uk": "збут, відділ продажів",
+        "ar": "المبيعات، التوزيع",
+        "it": "vendita, distribuzione"
+      },
+      "synonyms": [
+        "der Verkauf",
+        "der Absatz"
+      ],
+      "antonyms": [
+        "der Einkauf"
+      ],
+      "example": {
+        "de": "Sie arbeitet seit drei Jahren im Vertrieb.",
+        "tr": "Üç yıldır satış departmanında çalışıyor.",
+        "en": "She has been working in sales for three years.",
+        "uk": "Вона вже три роки працює у відділі збуту.",
+        "ar": "تعمل في قسم المبيعات منذ ثلاث سنوات.",
+        "it": "Lavora da tre anni nella distribuzione."
+      },
+      "note": null
+    },
+    {
+      "id": "dienstleistung",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Dienstleistung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Dienstleistungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Arbeit, die man für andere gegen Bezahlung macht, ohne ein Produkt herzustellen",
+        "tr": "hizmet",
+        "en": "service",
+        "uk": "послуга",
+        "ar": "خدمة",
+        "it": "servizio"
+      },
+      "synonyms": [
+        "der Service"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Unsere Firma bietet Dienstleistungen im IT-Bereich an.",
+        "tr": "Firmamız bilişim alanında hizmetler sunuyor.",
+        "en": "Our company offers services in the IT sector.",
+        "uk": "Наша компанія надає послуги у сфері ІТ.",
+        "ar": "تقدم شركتنا خدمات في مجال تكنولوجيا المعلومات.",
+        "it": "La nostra azienda offre servizi nel settore informatico."
+      },
+      "note": null
+    },
+    {
+      "id": "verkaufsvertrag",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Verkaufsvertrag",
+      "type": "noun",
+      "article": "der",
+      "plural": "Verkaufsverträge",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Vertrag, in dem der Verkauf einer Sache geregelt wird",
+        "tr": "satış sözleşmesi",
+        "en": "sales contract",
+        "uk": "договір купівлі-продажу",
+        "ar": "عقد بيع",
+        "it": "contratto di vendita"
+      },
+      "synonyms": [
+        "der Kaufvertrag"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Beide Seiten haben den Verkaufsvertrag unterschrieben.",
+        "tr": "Her iki taraf da satış sözleşmesini imzaladı.",
+        "en": "Both parties have signed the sales contract.",
+        "uk": "Обидві сторони підписали договір купівлі-продажу.",
+        "ar": "وقّع الطرفان عقد البيع.",
+        "it": "Entrambe le parti hanno firmato il contratto di vendita."
+      },
+      "note": null
+    },
+    {
+      "id": "beschaffen",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "beschaffen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "beschafft",
+        "praeteritum": "beschaffte",
+        "perfekt": "hat beschafft"
+      },
+      "meaning": {
+        "de": "Etwas besorgen, das man braucht",
+        "tr": "temin etmek, tedarik etmek",
+        "en": "to procure, to obtain",
+        "uk": "діставати, забезпечувати",
+        "ar": "يوفّر، يحصل على",
+        "it": "procurare, reperire"
+      },
+      "synonyms": [
+        "besorgen",
+        "organisieren"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Der Einkauf muss neue Laptops für das Team beschaffen.",
+        "tr": "Satın alma bölümü ekip için yeni dizüstü bilgisayarlar temin etmeli.",
+        "en": "Purchasing has to procure new laptops for the team.",
+        "uk": "Відділ закупівель має придбати нові ноутбуки для команди.",
+        "ar": "يجب على قسم المشتريات توفير حواسيب محمولة جديدة للفريق.",
+        "it": "L'ufficio acquisti deve procurare nuovi portatili per il team."
+      },
+      "note": "(jemandem (Dat.)) etwas (Akk.) beschaffen; Nomen: die Beschaffung"
+    },
+    {
+      "id": "rekrutieren",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "rekrutieren",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "rekrutiert",
+        "praeteritum": "rekrutierte",
+        "perfekt": "hat rekrutiert"
+      },
+      "meaning": {
+        "de": "Neue Mitarbeiter oder Mitglieder suchen und gewinnen",
+        "tr": "işe almak, eleman bulmak",
+        "en": "to recruit",
+        "uk": "набирати, рекрутувати",
+        "ar": "يجنّد، يستقطب (موظفين)",
+        "it": "reclutare"
+      },
+      "synonyms": [
+        "anwerben",
+        "einstellen"
+      ],
+      "antonyms": [
+        "entlassen"
+      ],
+      "example": {
+        "de": "Das Unternehmen rekrutiert Fachkräfte aus dem Ausland.",
+        "tr": "Şirket yurt dışından kalifiye eleman alıyor.",
+        "en": "The company recruits skilled workers from abroad.",
+        "uk": "Компанія набирає фахівців з-за кордону.",
+        "ar": "تستقطب الشركة عمالًا مهرة من الخارج.",
+        "it": "L'azienda recluta personale qualificato dall'estero."
+      },
+      "note": "jemanden (Akk.) rekrutieren"
+    },
+    {
+      "id": "bescheren",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "bescheren",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "beschert",
+        "praeteritum": "bescherte",
+        "perfekt": "hat beschert"
+      },
+      "meaning": {
+        "de": "Jemandem etwas bringen oder schenken (oft Glück, Erfolg oder auch Probleme)",
+        "tr": "getirmek, hediye etmek, nasip etmek",
+        "en": "to bring, to give (as a gift)",
+        "uk": "дарувати, приносити",
+        "ar": "يجلب، يهدي",
+        "it": "regalare, portare"
+      },
+      "synonyms": [
+        "schenken",
+        "bringen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Das neue Produkt hat der Firma einen großen Erfolg beschert.",
+        "tr": "Yeni ürün firmaya büyük bir başarı getirdi.",
+        "en": "The new product brought the company great success.",
+        "uk": "Новий продукт приніс фірмі великий успіх.",
+        "ar": "جلب المنتج الجديد للشركة نجاحًا كبيرًا.",
+        "it": "Il nuovo prodotto ha regalato all'azienda un grande successo."
+      },
+      "note": "jemandem (Dat.) etwas (Akk.) bescheren; die Bescherung = Geschenke an Weihnachten"
+    },
+    {
+      "id": "beherrschen",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "beherrschen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "beherrscht",
+        "praeteritum": "beherrschte",
+        "perfekt": "hat beherrscht"
+      },
+      "meaning": {
+        "de": "Etwas sehr gut können; auch: Macht über etwas haben",
+        "tr": "iyi bilmek, hâkim olmak; egemen olmak",
+        "en": "to master, to have a command of; to dominate",
+        "uk": "володіти, опанувати; панувати",
+        "ar": "يتقن؛ يسيطر على",
+        "it": "padroneggiare, dominare"
+      },
+      "synonyms": [
+        "können",
+        "kontrollieren"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Sie beherrscht drei Fremdsprachen fließend.",
+        "tr": "Üç yabancı dile akıcı şekilde hâkim.",
+        "en": "She has a fluent command of three foreign languages.",
+        "uk": "Вона вільно володіє трьома іноземними мовами.",
+        "ar": "تتقن ثلاث لغات أجنبية بطلاقة.",
+        "it": "Padroneggia fluentemente tre lingue straniere."
+      },
+      "note": "etwas (Akk.) beherrschen; sich beherrschen = sich kontrollieren"
+    },
+    {
+      "id": "vorschrift",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Vorschrift",
+      "type": "noun",
+      "article": "die",
+      "plural": "Vorschriften",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine offizielle Regel, die man befolgen muss",
+        "tr": "kural, yönetmelik, talimat",
+        "en": "regulation, rule",
+        "uk": "правило, припис",
+        "ar": "لائحة، قاعدة، تعليمات",
+        "it": "norma, regolamento, prescrizione"
+      },
+      "synonyms": [
+        "die Regel",
+        "die Bestimmung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Bitte halten Sie sich an die Sicherheitsvorschriften.",
+        "tr": "Lütfen güvenlik kurallarına uyun.",
+        "en": "Please comply with the safety regulations.",
+        "uk": "Будь ласка, дотримуйтеся правил безпеки.",
+        "ar": "يُرجى الالتزام بتعليمات السلامة.",
+        "it": "Si prega di rispettare le norme di sicurezza."
+      },
+      "note": "sich an die Vorschriften halten; gegen eine Vorschrift verstoßen"
+    },
+    {
+      "id": "herunterfahren",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "herunterfahren",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "fährt herunter",
+        "praeteritum": "fuhr herunter",
+        "perfekt": "hat heruntergefahren"
+      },
+      "meaning": {
+        "de": "Einen Computer oder eine Maschine ausschalten; auch: etwas reduzieren",
+        "tr": "(bilgisayarı) kapatmak; azaltmak",
+        "en": "to shut down; to reduce",
+        "uk": "вимикати (комп'ютер); скорочувати",
+        "ar": "يُطفئ (الحاسوب)؛ يخفّض",
+        "it": "spegnere (il computer); ridurre"
+      },
+      "synonyms": [
+        "ausschalten",
+        "reduzieren"
+      ],
+      "antonyms": [
+        "hochfahren"
+      ],
+      "example": {
+        "de": "Bitte fahren Sie den Computer am Abend herunter.",
+        "tr": "Lütfen akşamları bilgisayarı kapatın.",
+        "en": "Please shut down the computer in the evening.",
+        "uk": "Будь ласка, вимикайте комп'ютер увечері.",
+        "ar": "يُرجى إطفاء الحاسوب في المساء.",
+        "it": "Per favore spegnete il computer la sera."
+      },
+      "note": "etwas (Akk.) herunterfahren; mit sein: ist heruntergefahren = nach unten fahren"
+    },
+    {
+      "id": "absetzen",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "absetzen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "setzt ab",
+        "praeteritum": "setzte ab",
+        "perfekt": "hat abgesetzt"
+      },
+      "meaning": {
+        "de": "Etwas abnehmen oder hinstellen; Waren verkaufen; Kosten von der Steuer abziehen; jemanden aussteigen lassen",
+        "tr": "indirmek, çıkarmak; satmak; vergiden düşmek; (arabadan) bırakmak",
+        "en": "to put down, to take off; to sell; to deduct (from tax); to drop off",
+        "uk": "знімати, ставити; збувати; віднімати (з податку); висаджувати",
+        "ar": "يُنزل، يخلع؛ يبيع؛ يخصم (من الضريبة)؛ يُنزل (راكبًا)",
+        "it": "togliere, posare; vendere; detrarre; far scendere"
+      },
+      "synonyms": [
+        "abnehmen",
+        "verkaufen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Fahrtkosten kann man von der Steuer absetzen.",
+        "tr": "Yol masrafları vergiden düşülebilir.",
+        "en": "Travel costs can be deducted from tax.",
+        "uk": "Транспортні витрати можна віднімати з податків.",
+        "ar": "يمكن خصم تكاليف التنقل من الضريبة.",
+        "it": "Le spese di viaggio si possono detrarre dalle tasse."
+      },
+      "note": "etwas (Akk.) (von der Steuer) absetzen; jemanden (Akk.) am Bahnhof absetzen; Nomen: der Absatz"
+    },
+    {
+      "id": "gelaende",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Gelände",
+      "type": "noun",
+      "article": "das",
+      "plural": "Gelände",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein größeres Stück Land, z. B. das Grundstück einer Firma",
+        "tr": "arazi, alan, saha",
+        "en": "site, grounds, terrain",
+        "uk": "територія, місцевість",
+        "ar": "أرض، موقع، ساحة",
+        "it": "area, terreno, sito"
+      },
+      "synonyms": [
+        "das Grundstück",
+        "das Areal"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Auf dem Firmengelände ist Rauchen verboten.",
+        "tr": "Şirket arazisinde sigara içmek yasaktır.",
+        "en": "Smoking is prohibited on the company premises.",
+        "uk": "На території підприємства палити заборонено.",
+        "ar": "التدخين ممنوع في موقع الشركة.",
+        "it": "Nell'area aziendale è vietato fumare."
+      },
+      "note": null
+    },
+    {
+      "id": "benachrichtigen",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "benachrichtigen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "benachrichtigt",
+        "praeteritum": "benachrichtigte",
+        "perfekt": "hat benachrichtigt"
+      },
+      "meaning": {
+        "de": "Jemandem eine Information oder Nachricht geben",
+        "tr": "haber vermek, bildirmek",
+        "en": "to notify, to inform",
+        "uk": "повідомляти, сповіщати",
+        "ar": "يُبلغ، يُخطر",
+        "it": "avvisare, informare"
+      },
+      "synonyms": [
+        "informieren",
+        "Bescheid geben"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Wir benachrichtigen Sie, sobald die Ware da ist.",
+        "tr": "Mal gelir gelmez size haber vereceğiz.",
+        "en": "We will notify you as soon as the goods arrive.",
+        "uk": "Ми повідомимо вас, щойно товар надійде.",
+        "ar": "سنبلغكم فور وصول البضاعة.",
+        "it": "La avviseremo non appena la merce sarà arrivata."
+      },
+      "note": "jemanden (Akk.) von etwas (Dat.) / über etwas (Akk.) benachrichtigen; Nomen: die Benachrichtigung"
+    },
+    {
+      "id": "einweisung",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Einweisung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Einweisungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Erklärung, wie eine Arbeit oder ein Gerät funktioniert; auch: die Aufnahme in ein Krankenhaus",
+        "tr": "oryantasyon, işe alıştırma; (hastaneye) yatırılma",
+        "en": "induction, briefing, instruction; admission (to hospital)",
+        "uk": "інструктаж; направлення (до лікарні)",
+        "ar": "تعريف، إرشاد أولي؛ إدخال (إلى المستشفى)",
+        "it": "istruzione, introduzione; ricovero"
+      },
+      "synonyms": [
+        "die Einarbeitung",
+        "die Unterweisung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Neue Mitarbeiter bekommen am ersten Tag eine Einweisung.",
+        "tr": "Yeni çalışanlar ilk gün bir oryantasyon alırlar.",
+        "en": "New employees receive an induction on their first day.",
+        "uk": "Нові працівники проходять інструктаж у перший день.",
+        "ar": "يتلقى الموظفون الجدد إرشادًا أوليًا في اليوم الأول.",
+        "it": "I nuovi dipendenti ricevono un'introduzione il primo giorno."
+      },
+      "note": "eine Einweisung in etwas (Akk.) bekommen; Verb: einweisen"
+    },
+    {
+      "id": "mahnung",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Mahnung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Mahnungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Brief, der an eine noch nicht bezahlte Rechnung erinnert",
+        "tr": "ödeme ihtarı, uyarı mektubu",
+        "en": "reminder (of payment), dunning letter",
+        "uk": "нагадування про оплату",
+        "ar": "إنذار بالدفع، تذكير",
+        "it": "sollecito di pagamento"
+      },
+      "synonyms": [
+        "die Zahlungserinnerung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Wenn Sie nicht zahlen, bekommen Sie eine Mahnung.",
+        "tr": "Ödeme yapmazsanız bir ödeme ihtarı alırsınız.",
+        "en": "If you don't pay, you will receive a reminder.",
+        "uk": "Якщо ви не заплатите, отримаєте нагадування про оплату.",
+        "ar": "إذا لم تدفع، ستتلقى إنذارًا بالدفع.",
+        "it": "Se non paga, riceverà un sollecito."
+      },
+      "note": "Verb: mahnen"
+    },
+    {
+      "id": "einschliesslich",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "einschließlich",
+      "type": "preposition",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Mit dazugerechnet, inklusive",
+        "tr": "dahil, içinde olmak üzere",
+        "en": "including, inclusive of",
+        "uk": "включно з",
+        "ar": "بما في ذلك، شاملًا",
+        "it": "incluso, compreso"
+      },
+      "synonyms": [
+        "inklusive",
+        "samt"
+      ],
+      "antonyms": [
+        "ausschließlich",
+        "exklusive"
+      ],
+      "example": {
+        "de": "Der Preis beträgt 50 Euro einschließlich Versand.",
+        "tr": "Fiyat kargo dahil 50 Euro'dur.",
+        "en": "The price is 50 euros including shipping.",
+        "uk": "Ціна становить 50 євро включно з доставкою.",
+        "ar": "يبلغ السعر 50 يورو شاملًا الشحن.",
+        "it": "Il prezzo è di 50 euro, spedizione inclusa."
+      },
+      "note": "einschließlich + Gen. (einschließlich der Kosten); auch als Adverb: bis einschließlich Freitag"
+    },
+    {
+      "id": "stufe",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "Stufe",
+      "type": "noun",
+      "article": "die",
+      "plural": "Stufen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Teil einer Treppe; auch: ein Niveau oder eine Phase",
+        "tr": "basamak; seviye, aşama",
+        "en": "step; level, stage",
+        "uk": "сходинка; рівень, ступінь",
+        "ar": "درجة (سلّم)؛ مستوى، مرحلة",
+        "it": "gradino; livello, fase"
+      },
+      "synonyms": [
+        "das Niveau",
+        "die Phase"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Das Projekt befindet sich jetzt in der zweiten Stufe.",
+        "tr": "Proje şu anda ikinci aşamada.",
+        "en": "The project is now in the second stage.",
+        "uk": "Проєкт зараз перебуває на другому етапі.",
+        "ar": "المشروع الآن في المرحلة الثانية.",
+        "it": "Il progetto si trova ora nella seconda fase."
+      },
+      "note": null
+    },
+    {
+      "id": "betreten",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "betreten",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "betritt",
+        "praeteritum": "betrat",
+        "perfekt": "hat betreten"
+      },
+      "meaning": {
+        "de": "In einen Raum oder auf eine Fläche gehen",
+        "tr": "girmek, adım atmak",
+        "en": "to enter, to step onto",
+        "uk": "входити, ступати",
+        "ar": "يدخل، يطأ",
+        "it": "entrare, calpestare"
+      },
+      "synonyms": [
+        "hineingehen",
+        "eintreten"
+      ],
+      "antonyms": [
+        "verlassen"
+      ],
+      "example": {
+        "de": "Das Betreten der Baustelle ist verboten.",
+        "tr": "İnşaat alanına girmek yasaktır.",
+        "en": "Entering the construction site is prohibited.",
+        "uk": "Входити на будівельний майданчик заборонено.",
+        "ar": "يُمنع دخول موقع البناء.",
+        "it": "È vietato entrare nel cantiere."
+      },
+      "note": "etwas (Akk.) betreten (ohne Präposition)"
+    },
+    {
+      "id": "festlegen",
+      "source": "notes",
+      "date": "2026-11-11",
+      "word": "festlegen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "legt fest",
+        "praeteritum": "legte fest",
+        "perfekt": "hat festgelegt"
+      },
+      "meaning": {
+        "de": "Etwas verbindlich bestimmen oder entscheiden",
+        "tr": "belirlemek, kararlaştırmak",
+        "en": "to determine, to set, to fix",
+        "uk": "встановлювати, визначати",
+        "ar": "يحدّد، يقرّر",
+        "it": "stabilire, fissare"
+      },
+      "synonyms": [
+        "bestimmen",
+        "vereinbaren"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Wir müssen noch einen Termin für das Meeting festlegen.",
+        "tr": "Toplantı için henüz bir tarih belirlememiz gerekiyor.",
+        "en": "We still need to set a date for the meeting.",
+        "uk": "Нам ще треба визначити дату зустрічі.",
+        "ar": "لا يزال علينا تحديد موعد للاجتماع.",
+        "it": "Dobbiamo ancora fissare una data per la riunione."
+      },
+      "note": "etwas (Akk.) festlegen; sich auf etwas (Akk.) festlegen = sich entscheiden"
+    },
+    {
+      "id": "minderwertig",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "minderwertig",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Von schlechter Qualität, nicht viel wert",
+        "tr": "düşük kaliteli, değersiz",
+        "en": "inferior, low-quality",
+        "uk": "неякісний, низькосортний",
+        "ar": "رديء، منخفض الجودة",
+        "it": "scadente, di qualità inferiore"
+      },
+      "synonyms": [
+        "schlecht",
+        "billig"
+      ],
+      "antonyms": [
+        "hochwertig"
+      ],
+      "example": {
+        "de": "Der Kunde hat sich über minderwertiges Material beschwert.",
+        "tr": "Müşteri düşük kaliteli malzemeden şikâyet etti.",
+        "en": "The customer complained about inferior material.",
+        "uk": "Клієнт поскаржився на неякісний матеріал.",
+        "ar": "اشتكى الزبون من مواد رديئة.",
+        "it": "Il cliente si è lamentato del materiale scadente."
+      },
+      "note": null
+    },
+    {
+      "id": "senkrecht",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "senkrecht",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Gerade von oben nach unten, im rechten Winkel zum Boden",
+        "tr": "dikey, düşey",
+        "en": "vertical, perpendicular",
+        "uk": "вертикальний, прямовисний",
+        "ar": "عمودي",
+        "it": "verticale, perpendicolare"
+      },
+      "synonyms": [
+        "vertikal",
+        "lotrecht"
+      ],
+      "antonyms": [
+        "waagerecht",
+        "horizontal"
+      ],
+      "example": {
+        "de": "Die Wand muss genau senkrecht stehen.",
+        "tr": "Duvar tam dikey durmalı.",
+        "en": "The wall must be exactly vertical.",
+        "uk": "Стіна має стояти точно вертикально.",
+        "ar": "يجب أن يكون الجدار عموديًا تمامًا.",
+        "it": "Il muro deve essere perfettamente verticale."
+      },
+      "note": null
+    },
+    {
+      "id": "ausgedehnt",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "ausgedehnt",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Groß, weit oder lang (in Raum oder Zeit)",
+        "tr": "geniş, uzun, kapsamlı",
+        "en": "extensive, extended, long",
+        "uk": "розлогий, тривалий",
+        "ar": "واسع، ممتد، مطوّل",
+        "it": "esteso, lungo, ampio"
+      },
+      "synonyms": [
+        "weit",
+        "lang",
+        "umfangreich"
+      ],
+      "antonyms": [
+        "kurz",
+        "klein"
+      ],
+      "example": {
+        "de": "Am Sonntag machen wir einen ausgedehnten Spaziergang.",
+        "tr": "Pazar günü uzun bir yürüyüş yapıyoruz.",
+        "en": "On Sunday we go for a long walk.",
+        "uk": "У неділю ми вирушаємо на тривалу прогулянку.",
+        "ar": "يوم الأحد نقوم بنزهة طويلة.",
+        "it": "Domenica facciamo una lunga passeggiata."
+      },
+      "note": "Partizip II von „ausdehnen“"
+    },
+    {
+      "id": "massgebend",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "maßgebend",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Sehr wichtig und entscheidend für etwas",
+        "tr": "belirleyici, esas alınan, yetkili",
+        "en": "decisive, authoritative, relevant",
+        "uk": "визначальний, вирішальний",
+        "ar": "حاسم، معياري، مرجعي",
+        "it": "determinante, decisivo"
+      },
+      "synonyms": [
+        "maßgeblich",
+        "entscheidend"
+      ],
+      "antonyms": [
+        "unwichtig"
+      ],
+      "example": {
+        "de": "Für die Berechnung ist das Bruttogehalt maßgebend.",
+        "tr": "Hesaplamada esas alınan brüt maaştır.",
+        "en": "The gross salary is decisive for the calculation.",
+        "uk": "Для розрахунку визначальною є зарплата брутто.",
+        "ar": "الراتب الإجمالي هو المعيار الحاسم للحساب.",
+        "it": "Per il calcolo è determinante lo stipendio lordo."
+      },
+      "note": "für etwas (Akk.) maßgebend sein; Schweizer Schreibung: massgebend"
+    },
+    {
+      "id": "untergang",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "Untergang",
+      "type": "noun",
+      "article": "der",
+      "plural": "Untergänge",
+      "reflexive": false,
+      "meaning": {
+        "de": "Das Sinken eines Schiffes; das Ende oder der Zusammenbruch von etwas; das Verschwinden der Sonne am Horizont",
+        "tr": "batış, çöküş; (güneşin) batışı",
+        "en": "sinking; downfall, decline; (sun)set",
+        "uk": "загибель, занепад; захід (сонця)",
+        "ar": "غرق، انهيار، زوال؛ غروب",
+        "it": "affondamento, declino, tramonto"
+      },
+      "synonyms": [
+        "der Zusammenbruch",
+        "das Ende"
+      ],
+      "antonyms": [
+        "der Aufstieg",
+        "der Aufgang"
+      ],
+      "example": {
+        "de": "Der Film erzählt vom Untergang der Titanic.",
+        "tr": "Film Titanik'in batışını anlatıyor.",
+        "en": "The film tells of the sinking of the Titanic.",
+        "uk": "Фільм розповідає про загибель «Титаніка».",
+        "ar": "يروي الفيلم قصة غرق التيتانيك.",
+        "it": "Il film racconta l'affondamento del Titanic."
+      },
+      "note": "Verb: untergehen; der Sonnenuntergang"
+    },
+    {
+      "id": "umfassen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "umfassen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "umfasst",
+        "praeteritum": "umfasste",
+        "perfekt": "hat umfasst"
+      },
+      "meaning": {
+        "de": "Etwas als Inhalt oder Bestandteil haben",
+        "tr": "kapsamak, içermek",
+        "en": "to comprise, to include, to cover",
+        "uk": "охоплювати, містити",
+        "ar": "يشمل، يتضمّن",
+        "it": "comprendere, includere"
+      },
+      "synonyms": [
+        "beinhalten",
+        "enthalten"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Der Kurs umfasst zehn Lektionen.",
+        "tr": "Kurs on dersi kapsıyor.",
+        "en": "The course comprises ten lessons.",
+        "uk": "Курс охоплює десять уроків.",
+        "ar": "تشمل الدورة عشرة دروس.",
+        "it": "Il corso comprende dieci lezioni."
+      },
+      "note": "etwas (Akk.) umfassen; untrennbar (umfasst, nicht: fasst um); Adj.: umfassend"
+    },
+    {
+      "id": "unverzichtbar",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "unverzichtbar",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "So wichtig, dass man es nicht weglassen kann",
+        "tr": "vazgeçilmez",
+        "en": "indispensable, essential",
+        "uk": "незамінний, необхідний",
+        "ar": "لا غنى عنه",
+        "it": "indispensabile"
+      },
+      "synonyms": [
+        "notwendig",
+        "unentbehrlich"
+      ],
+      "antonyms": [
+        "überflüssig",
+        "verzichtbar"
+      ],
+      "example": {
+        "de": "Gute Deutschkenntnisse sind für diese Stelle unverzichtbar.",
+        "tr": "İyi Almanca bilgisi bu pozisyon için vazgeçilmezdir.",
+        "en": "Good German skills are essential for this position.",
+        "uk": "Добре знання німецької для цієї посади є необхідним.",
+        "ar": "المعرفة الجيدة بالألمانية لا غنى عنها لهذه الوظيفة.",
+        "it": "Una buona conoscenza del tedesco è indispensabile per questo posto."
+      },
+      "note": "für jemanden/etwas (Akk.) unverzichtbar sein"
+    },
+    {
+      "id": "maechtig",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "mächtig",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Mit viel Macht oder Kraft; sehr groß und stark",
+        "tr": "güçlü, kudretli; devasa",
+        "en": "powerful, mighty",
+        "uk": "могутній, потужний",
+        "ar": "قوي، جبّار",
+        "it": "potente"
+      },
+      "synonyms": [
+        "einflussreich",
+        "stark"
+      ],
+      "antonyms": [
+        "machtlos",
+        "schwach"
+      ],
+      "example": {
+        "de": "Er ist einer der mächtigsten Männer der Firma.",
+        "tr": "Şirketin en güçlü adamlarından biri.",
+        "en": "He is one of the most powerful men in the company.",
+        "uk": "Він один із наймогутніших людей у фірмі.",
+        "ar": "إنه من أقوى الرجال في الشركة.",
+        "it": "È uno degli uomini più potenti dell'azienda."
+      },
+      "note": "einer Sprache (Gen.) mächtig sein = sie beherrschen"
+    },
+    {
+      "id": "primaer",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "primär",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "An erster Stelle, am wichtigsten",
+        "tr": "birincil, öncelikli",
+        "en": "primary, primarily",
+        "uk": "первинний, головний",
+        "ar": "أساسي، أوّلي",
+        "it": "primario"
+      },
+      "synonyms": [
+        "vorrangig",
+        "hauptsächlich"
+      ],
+      "antonyms": [
+        "sekundär"
+      ],
+      "example": {
+        "de": "Primär geht es uns um die Sicherheit der Mitarbeiter.",
+        "tr": "Bizim için öncelikli olan çalışanların güvenliği.",
+        "en": "Our primary concern is the safety of the employees.",
+        "uk": "Насамперед нам ідеться про безпеку працівників.",
+        "ar": "ما يهمنا في المقام الأول هو سلامة الموظفين.",
+        "it": "Ci interessa primariamente la sicurezza dei dipendenti."
+      },
+      "note": "auch als Adverb: primär = in erster Linie"
+    },
+    {
+      "id": "vielfach",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "vielfach",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Oft, häufig; mehrmals so viel",
+        "tr": "çok kez, sık sık; kat kat",
+        "en": "multiple, many times; frequently",
+        "uk": "багаторазовий, часто",
+        "ar": "مرارًا، متعدد الأضعاف",
+        "it": "molteplice, più volte, spesso"
+      },
+      "synonyms": [
+        "oft",
+        "häufig",
+        "mehrfach"
+      ],
+      "antonyms": [
+        "selten"
+      ],
+      "example": {
+        "de": "Dieses Problem wurde schon vielfach diskutiert.",
+        "tr": "Bu sorun daha önce birçok kez tartışıldı.",
+        "en": "This problem has already been discussed many times.",
+        "uk": "Цю проблему вже неодноразово обговорювали.",
+        "ar": "نوقشت هذه المشكلة مرارًا.",
+        "it": "Questo problema è già stato discusso più volte."
+      },
+      "note": "oft als Adverb: vielfach = häufig; um ein Vielfaches"
+    },
+    {
+      "id": "schlicht",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "schlicht",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Einfach, ohne Schmuck; auch: einfach nur, ganz einfach",
+        "tr": "sade, yalın; düpedüz",
+        "en": "plain, simple; simply",
+        "uk": "простий, скромний; просто",
+        "ar": "بسيط، بلا زخرفة؛ ببساطة",
+        "it": "semplice, sobrio; semplicemente"
+      },
+      "synonyms": [
+        "einfach",
+        "schmucklos"
+      ],
+      "antonyms": [
+        "prunkvoll",
+        "verziert"
+      ],
+      "example": {
+        "de": "Das Zimmer ist schlicht, aber gemütlich eingerichtet.",
+        "tr": "Oda sade ama rahat döşenmiş.",
+        "en": "The room is furnished simply but cosily.",
+        "uk": "Кімната обставлена просто, але затишно.",
+        "ar": "الغرفة مفروشة ببساطة لكنها مريحة.",
+        "it": "La stanza è arredata in modo sobrio ma accogliente."
+      },
+      "note": "schlicht und einfach = ganz einfach"
+    },
+    {
+      "id": "knochen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "Knochen",
+      "type": "noun",
+      "article": "der",
+      "plural": "Knochen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein harter Teil des Skeletts bei Mensch und Tier",
+        "tr": "kemik",
+        "en": "bone",
+        "uk": "кістка",
+        "ar": "عظم",
+        "it": "osso"
+      },
+      "synonyms": [],
+      "antonyms": [],
+      "example": {
+        "de": "Der Hund vergräbt einen Knochen im Garten.",
+        "tr": "Köpek bahçeye bir kemik gömüyor.",
+        "en": "The dog buries a bone in the garden.",
+        "uk": "Собака закопує кістку в саду.",
+        "ar": "الكلب يدفن عظمة في الحديقة.",
+        "it": "Il cane sotterra un osso in giardino."
+      },
+      "note": "bis auf die Knochen = völlig"
+    },
+    {
+      "id": "geniessen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "genießen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "genießt",
+        "praeteritum": "genoss",
+        "perfekt": "hat genossen"
+      },
+      "meaning": {
+        "de": "Etwas mit Freude erleben",
+        "tr": "tadını çıkarmak, keyif almak",
+        "en": "to enjoy",
+        "uk": "насолоджуватися",
+        "ar": "يستمتع بـ",
+        "it": "godere, gustare"
+      },
+      "synonyms": [
+        "sich freuen über",
+        "auskosten"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Am Wochenende genießt sie die Ruhe auf dem Land.",
+        "tr": "Hafta sonu kırsaldaki sessizliğin tadını çıkarıyor.",
+        "en": "At the weekend she enjoys the peace in the countryside.",
+        "uk": "На вихідних вона насолоджується тишею за містом.",
+        "ar": "في عطلة نهاية الأسبوع تستمتع بالهدوء في الريف.",
+        "it": "Nel fine settimana si gode la tranquillità in campagna."
+      },
+      "note": "etwas (Akk.) genießen; Vertrauen/Ansehen genießen"
+    },
+    {
+      "id": "wachsen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "wachsen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "wächst",
+        "praeteritum": "wuchs",
+        "perfekt": "ist gewachsen"
+      },
+      "meaning": {
+        "de": "Größer werden; sich entwickeln",
+        "tr": "büyümek, gelişmek, artmak",
+        "en": "to grow",
+        "uk": "рости, зростати",
+        "ar": "ينمو، يكبر",
+        "it": "crescere"
+      },
+      "synonyms": [
+        "zunehmen",
+        "steigen"
+      ],
+      "antonyms": [
+        "schrumpfen",
+        "abnehmen"
+      ],
+      "example": {
+        "de": "Das Unternehmen wächst jedes Jahr um zehn Prozent.",
+        "tr": "Şirket her yıl yüzde on büyüyor.",
+        "en": "The company grows by ten percent every year.",
+        "uk": "Компанія щороку зростає на десять відсотків.",
+        "ar": "تنمو الشركة كل عام بنسبة عشرة بالمائة.",
+        "it": "L'azienda cresce ogni anno del dieci per cento."
+      },
+      "note": "intransitiv (ohne Objekt); um … Prozent wachsen; jemandem (Dat.) gewachsen sein = mit etwas fertigwerden"
+    },
+    {
+      "id": "beben",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "Beben",
+      "type": "noun",
+      "article": "das",
+      "plural": "Beben",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine starke Erschütterung der Erde; kurz für Erdbeben",
+        "tr": "deprem, sarsıntı",
+        "en": "earthquake, quake, tremor",
+        "uk": "землетрус, поштовх",
+        "ar": "زلزال، هزّة",
+        "it": "terremoto, scossa"
+      },
+      "synonyms": [
+        "das Erdbeben",
+        "die Erschütterung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Nach dem Beben waren viele Häuser zerstört.",
+        "tr": "Depremden sonra birçok ev yıkılmıştı.",
+        "en": "After the earthquake, many houses were destroyed.",
+        "uk": "Після землетрусу багато будинків було зруйновано.",
+        "ar": "بعد الزلزال كانت منازل كثيرة مدمّرة.",
+        "it": "Dopo il terremoto molte case erano distrutte."
+      },
+      "note": "Verb: beben = zittern"
+    },
+    {
+      "id": "ueberlastung",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "Überlastung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Überlastungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Zu viel Arbeit oder Belastung für eine Person oder ein System",
+        "tr": "aşırı yüklenme, aşırı iş yükü",
+        "en": "overload, overwork",
+        "uk": "перевантаження",
+        "ar": "إرهاق، حِمل زائد",
+        "it": "sovraccarico"
+      },
+      "synonyms": [
+        "die Überforderung",
+        "der Stress"
+      ],
+      "antonyms": [
+        "die Unterforderung"
+      ],
+      "example": {
+        "de": "Durch die Überlastung wurde sie krank.",
+        "tr": "Aşırı iş yükü yüzünden hastalandı.",
+        "en": "She became ill because of the overload.",
+        "uk": "Через перевантаження вона захворіла.",
+        "ar": "مرضت بسبب الإرهاق.",
+        "it": "A causa del sovraccarico si è ammalata."
+      },
+      "note": null
+    },
+    {
+      "id": "unterforderung",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "Unterforderung",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Zustand, in dem jemand zu leichte oder zu wenige Aufgaben hat",
+        "tr": "yeteneğinin altında iş yapma, sıkılma",
+        "en": "lack of challenge, being underchallenged",
+        "uk": "недостатнє навантаження",
+        "ar": "قلة التحدي، عمل دون القدرات",
+        "it": "mancanza di stimoli, sottoutilizzo"
+      },
+      "synonyms": [
+        "die Langeweile"
+      ],
+      "antonyms": [
+        "die Überforderung",
+        "die Überlastung"
+      ],
+      "example": {
+        "de": "Auch Unterforderung im Job kann krank machen.",
+        "tr": "İşte yeteneğinin altında çalışmak da insanı hasta edebilir.",
+        "en": "Being underchallenged at work can also make you ill.",
+        "uk": "Недостатнє навантаження на роботі теж може спричинити хворобу.",
+        "ar": "قلة التحدي في العمل قد تسبب المرض أيضًا.",
+        "it": "Anche la mancanza di stimoli sul lavoro può far ammalare."
+      },
+      "note": "Verb: jemanden (Akk.) unterfordern"
+    },
+    {
+      "id": "empfindlich",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "empfindlich",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Reagiert schnell auf Reize oder Kritik; leicht zu beschädigen",
+        "tr": "hassas, duyarlı, alıngan",
+        "en": "sensitive, delicate",
+        "uk": "чутливий, вразливий",
+        "ar": "حسّاس، رقيق",
+        "it": "sensibile, delicato"
+      },
+      "synonyms": [
+        "sensibel",
+        "zart"
+      ],
+      "antonyms": [
+        "robust",
+        "unempfindlich"
+      ],
+      "example": {
+        "de": "Meine Haut ist sehr empfindlich gegen Sonne.",
+        "tr": "Cildim güneşe karşı çok hassas.",
+        "en": "My skin is very sensitive to the sun.",
+        "uk": "Моя шкіра дуже чутлива до сонця.",
+        "ar": "بشرتي حساسة جدًا للشمس.",
+        "it": "La mia pelle è molto sensibile al sole."
+      },
+      "note": "empfindlich gegen etwas (Akk.) / auf etwas (Akk.) sein"
+    },
+    {
+      "id": "aufgeregt",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "aufgeregt",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Nervös oder voller Spannung",
+        "tr": "heyecanlı, telaşlı",
+        "en": "excited, nervous",
+        "uk": "схвильований",
+        "ar": "متحمّس، متوتّر",
+        "it": "agitato, emozionato"
+      },
+      "synonyms": [
+        "nervös",
+        "gespannt"
+      ],
+      "antonyms": [
+        "ruhig",
+        "gelassen"
+      ],
+      "example": {
+        "de": "Vor der Prüfung war sie sehr aufgeregt.",
+        "tr": "Sınavdan önce çok heyecanlıydı.",
+        "en": "She was very nervous before the exam.",
+        "uk": "Перед іспитом вона дуже хвилювалася.",
+        "ar": "كانت متوترة جدًا قبل الامتحان.",
+        "it": "Prima dell'esame era molto agitata."
+      },
+      "note": "Partizip II von „aufregen“; sich über etwas (Akk.) aufregen"
+    },
+    {
+      "id": "hereinrennen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "hereinrennen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "rennt herein",
+        "praeteritum": "rannte herein",
+        "perfekt": "ist hereingerannt"
+      },
+      "meaning": {
+        "de": "Schnell in einen Raum hineinlaufen (zum Sprecher hin)",
+        "tr": "koşarak içeri girmek",
+        "en": "to run in",
+        "uk": "забігати (всередину)",
+        "ar": "يدخل راكضًا",
+        "it": "entrare di corsa"
+      },
+      "synonyms": [
+        "hereinstürmen",
+        "hereinlaufen"
+      ],
+      "antonyms": [
+        "hinausrennen"
+      ],
+      "example": {
+        "de": "Plötzlich kam der Junge ins Zimmer hereingerannt.",
+        "tr": "Birden çocuk koşarak odaya girdi.",
+        "en": "Suddenly the boy came running into the room.",
+        "uk": "Раптом хлопчик забіг до кімнати.",
+        "ar": "فجأة دخل الصبي الغرفة راكضًا.",
+        "it": "All'improvviso il ragazzo entrò di corsa nella stanza."
+      },
+      "note": "intransitiv (ohne Objekt); in etwas (Akk.) hereinrennen; gemischte Konjugation"
+    },
+    {
+      "id": "lachend",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "lachend",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Während man lacht",
+        "tr": "gülerek, gülen",
+        "en": "laughing",
+        "uk": "сміючись, усміхнений",
+        "ar": "ضاحكًا",
+        "it": "ridendo, ridente"
+      },
+      "synonyms": [
+        "lächelnd",
+        "fröhlich"
+      ],
+      "antonyms": [
+        "weinend"
+      ],
+      "example": {
+        "de": "Lachend erzählte sie von ihrem Urlaub.",
+        "tr": "Gülerek tatilini anlattı.",
+        "en": "Laughing, she told us about her holiday.",
+        "uk": "Сміючись, вона розповідала про свою відпустку.",
+        "ar": "روت عن عطلتها وهي تضحك.",
+        "it": "Ridendo raccontò delle sue vacanze."
+      },
+      "note": "Partizip I von „lachen“"
+    },
+    {
+      "id": "hastig",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "hastig",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Sehr schnell und ohne Ruhe",
+        "tr": "aceleyle, telaşla",
+        "en": "hasty, hurried",
+        "uk": "поспішний",
+        "ar": "متعجّل، على عجل",
+        "it": "frettoloso"
+      },
+      "synonyms": [
+        "eilig",
+        "überstürzt"
+      ],
+      "antonyms": [
+        "langsam",
+        "gemächlich"
+      ],
+      "example": {
+        "de": "Er aß hastig sein Brot und rannte los.",
+        "tr": "Ekmeğini aceleyle yedi ve koşmaya başladı.",
+        "en": "He hastily ate his bread and ran off.",
+        "uk": "Він поспіхом з'їв свій хліб і побіг.",
+        "ar": "أكل خبزه على عجل وانطلق راكضًا.",
+        "it": "Mangiò in fretta il suo pane e corse via."
+      },
+      "note": "Nomen: die Hast"
+    },
+    {
+      "id": "schieben",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "schieben",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "schiebt",
+        "praeteritum": "schob",
+        "perfekt": "hat geschoben"
+      },
+      "meaning": {
+        "de": "Etwas mit Druck vor sich her bewegen",
+        "tr": "itmek, sürmek",
+        "en": "to push, to shove",
+        "uk": "штовхати, пересувати",
+        "ar": "يدفع",
+        "it": "spingere"
+      },
+      "synonyms": [
+        "drücken",
+        "rücken"
+      ],
+      "antonyms": [
+        "ziehen"
+      ],
+      "example": {
+        "de": "Sie schiebt den Kinderwagen durch den Park.",
+        "tr": "Bebek arabasını parkta itiyor.",
+        "en": "She pushes the pram through the park.",
+        "uk": "Вона штовхає дитячий візок парком.",
+        "ar": "تدفع عربة الأطفال عبر الحديقة.",
+        "it": "Spinge il passeggino attraverso il parco."
+      },
+      "note": "etwas (Akk.) schieben; die Schuld auf jemanden (Akk.) schieben"
+    },
+    {
+      "id": "klemmen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "klemmen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "klemmt",
+        "praeteritum": "klemmte",
+        "perfekt": "hat geklemmt"
+      },
+      "meaning": {
+        "de": "Fest zwischen zwei Dingen stecken; sich nicht richtig bewegen lassen",
+        "tr": "sıkışmak, takılmak; sıkıştırmak",
+        "en": "to jam, to stick; to clamp, to wedge",
+        "uk": "заїдати, застрягати; затискати",
+        "ar": "يعلق، ينحشر؛ يضغط بين شيئين",
+        "it": "incastrarsi, bloccarsi; stringere"
+      },
+      "synonyms": [
+        "stecken",
+        "festsitzen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Tür klemmt, ich bekomme sie nicht auf.",
+        "tr": "Kapı sıkışmış, açamıyorum.",
+        "en": "The door is stuck, I can't get it open.",
+        "uk": "Двері заїдають, я не можу їх відчинити.",
+        "ar": "الباب عالق، لا أستطيع فتحه.",
+        "it": "La porta è bloccata, non riesco ad aprirla."
+      },
+      "note": "intransitiv: die Tür klemmt; transitiv: sich (Dat.) etwas (Akk.) unter den Arm klemmen"
+    },
+    {
+      "id": "schnappen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "schnappen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "schnappt",
+        "praeteritum": "schnappte",
+        "perfekt": "hat geschnappt"
+      },
+      "meaning": {
+        "de": "Schnell nach etwas greifen; jemanden fangen",
+        "tr": "kapmak, yakalamak",
+        "en": "to snatch, to grab; to catch",
+        "uk": "хапати, ловити",
+        "ar": "يخطف، يمسك بسرعة",
+        "it": "afferrare, acchiappare"
+      },
+      "synonyms": [
+        "greifen",
+        "fangen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Er schnappte sich seine Jacke und ging hinaus.",
+        "tr": "Ceketini kaptı ve dışarı çıktı.",
+        "en": "He grabbed his jacket and went out.",
+        "uk": "Він схопив свою куртку і вийшов.",
+        "ar": "خطف سترته وخرج.",
+        "it": "Afferrò la giacca e uscì."
+      },
+      "note": "sich (Dat.) etwas (Akk.) schnappen; nach etwas (Dat.) schnappen; frische Luft schnappen"
+    },
+    {
+      "id": "nicken",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "nicken",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "nickt",
+        "praeteritum": "nickte",
+        "perfekt": "hat genickt"
+      },
+      "meaning": {
+        "de": "Den Kopf kurz nach unten bewegen, meist als Zeichen für „ja“",
+        "tr": "başını sallamak (evet anlamında)",
+        "en": "to nod",
+        "uk": "кивати",
+        "ar": "يومئ برأسه",
+        "it": "annuire"
+      },
+      "synonyms": [
+        "zustimmen"
+      ],
+      "antonyms": [
+        "den Kopf schütteln"
+      ],
+      "example": {
+        "de": "Der Chef nickte zustimmend.",
+        "tr": "Patron onaylarcasına başını salladı.",
+        "en": "The boss nodded in agreement.",
+        "uk": "Начальник схвально кивнув.",
+        "ar": "أومأ المدير برأسه موافقًا.",
+        "it": "Il capo annuì in segno di approvazione."
+      },
+      "note": "intransitiv (ohne Objekt); jemandem (Dat.) zunicken"
+    },
+    {
+      "id": "schwingen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "schwingen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "schwingt",
+        "praeteritum": "schwang",
+        "perfekt": "hat geschwungen"
+      },
+      "meaning": {
+        "de": "Sich hin und her bewegen; etwas im Bogen bewegen",
+        "tr": "sallanmak; sallamak, savurmak",
+        "en": "to swing, to wave",
+        "uk": "гойдатися; розмахувати",
+        "ar": "يتأرجح؛ يلوّح",
+        "it": "oscillare; agitare, brandire"
+      },
+      "synonyms": [
+        "schaukeln",
+        "schwenken"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Kinder schwingen auf der Schaukel hin und her.",
+        "tr": "Çocuklar salıncakta ileri geri sallanıyor.",
+        "en": "The children swing back and forth on the swing.",
+        "uk": "Діти гойдаються туди-сюди на гойдалці.",
+        "ar": "يتأرجح الأطفال ذهابًا وإيابًا على الأرجوحة.",
+        "it": "I bambini oscillano avanti e indietro sull'altalena."
+      },
+      "note": "etwas (Akk.) schwingen; sich auf etwas (Akk.) schwingen = schnell hinaufspringen; eine Rede schwingen (ugs.)"
+    },
+    {
+      "id": "verflixt",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "verflixt",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "(ugs.) ärgerlich, schwierig; Ausruf bei Ärger",
+        "tr": "lanet olası, kahrolası (hafif)",
+        "en": "darn, blasted, confounded",
+        "uk": "клятий, бісів",
+        "ar": "ملعون، لعين (مخفّف)",
+        "it": "maledetto, dannato"
+      },
+      "synonyms": [
+        "verdammt",
+        "ärgerlich"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Verflixt, ich habe meinen Schlüssel vergessen!",
+        "tr": "Hay aksi, anahtarımı unuttum!",
+        "en": "Darn, I've forgotten my key!",
+        "uk": "Чорт, я забув свій ключ!",
+        "ar": "تبًّا، نسيت مفتاحي!",
+        "it": "Accidenti, ho dimenticato la chiave!"
+      },
+      "note": "umgangssprachlich, milder als „verdammt“; Ausruf: Verflixt (noch mal)!"
+    },
+    {
+      "id": "sausen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "sausen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "saust",
+        "praeteritum": "sauste",
+        "perfekt": "ist gesaust"
+      },
+      "meaning": {
+        "de": "Sich sehr schnell bewegen; auch: laut rauschen (Wind)",
+        "tr": "hızla gitmek, fırlamak; uğuldamak",
+        "en": "to rush, to whizz; to whistle (wind)",
+        "uk": "мчати; свистіти (про вітер)",
+        "ar": "ينطلق بسرعة؛ يصفر (الريح)",
+        "it": "sfrecciare; sibilare"
+      },
+      "synonyms": [
+        "rasen",
+        "flitzen"
+      ],
+      "antonyms": [
+        "schleichen"
+      ],
+      "example": {
+        "de": "Das Kind saust mit dem Fahrrad um die Ecke.",
+        "tr": "Çocuk bisikletle köşeyi hızla dönüyor.",
+        "en": "The child whizzes round the corner on the bike.",
+        "uk": "Дитина мчить на велосипеді за ріг.",
+        "ar": "ينطلق الطفل بالدراجة حول الزاوية بسرعة.",
+        "it": "Il bambino sfreccia in bicicletta dietro l'angolo."
+      },
+      "note": "intransitiv (ohne Objekt); Bewegung: ist gesaust; Geräusch (Wind): hat gesaust"
+    },
+    {
+      "id": "vollgestopft",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "vollgestopft",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Ganz voll, sodass nichts mehr hineinpasst",
+        "tr": "tıka basa dolu",
+        "en": "crammed, stuffed full",
+        "uk": "напханий, переповнений",
+        "ar": "محشو، مكتظّ",
+        "it": "stipato, pieno zeppo"
+      },
+      "synonyms": [
+        "überfüllt",
+        "voll"
+      ],
+      "antonyms": [
+        "leer"
+      ],
+      "example": {
+        "de": "Der Keller ist mit alten Möbeln vollgestopft.",
+        "tr": "Bodrum eski mobilyalarla tıka basa dolu.",
+        "en": "The cellar is crammed with old furniture.",
+        "uk": "Підвал напханий старими меблями.",
+        "ar": "القبو مكتظّ بالأثاث القديم.",
+        "it": "La cantina è stipata di vecchi mobili."
+      },
+      "note": "mit etwas (Dat.) vollgestopft sein; Partizip II von „vollstopfen“"
+    },
+    {
+      "id": "knurrig",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "knurrig",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Schlecht gelaunt und unfreundlich",
+        "tr": "huysuz, aksi, homurdanan",
+        "en": "grumpy, gruff",
+        "uk": "буркотливий",
+        "ar": "نكِد، متذمّر",
+        "it": "brontolone, scontroso"
+      },
+      "synonyms": [
+        "mürrisch",
+        "grantig"
+      ],
+      "antonyms": [
+        "freundlich",
+        "gut gelaunt"
+      ],
+      "example": {
+        "de": "Morgens vor dem Kaffee ist mein Vater oft knurrig.",
+        "tr": "Babam sabahları kahveden önce genellikle huysuzdur.",
+        "en": "My father is often grumpy in the morning before coffee.",
+        "uk": "Зранку до кави мій батько часто буркотливий.",
+        "ar": "غالبًا ما يكون أبي نكِدًا صباحًا قبل القهوة.",
+        "it": "Al mattino prima del caffè mio padre è spesso scontroso."
+      },
+      "note": "Verb: knurren"
+    },
+    {
+      "id": "verstaubt",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "verstaubt",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Mit Staub bedeckt; auch: altmodisch",
+        "tr": "tozlu; modası geçmiş",
+        "en": "dusty; outdated",
+        "uk": "запилений; застарілий",
+        "ar": "مغبّر؛ عتيق",
+        "it": "impolverato; antiquato"
+      },
+      "synonyms": [
+        "staubig",
+        "altmodisch"
+      ],
+      "antonyms": [
+        "sauber",
+        "modern"
+      ],
+      "example": {
+        "de": "Auf dem Dachboden fanden wir eine verstaubte Kiste.",
+        "tr": "Tavan arasında tozlu bir sandık bulduk.",
+        "en": "We found a dusty box in the attic.",
+        "uk": "На горищі ми знайшли запилену скриню.",
+        "ar": "وجدنا صندوقًا مغبّرًا في العلّية.",
+        "it": "In soffitta abbiamo trovato una cassa impolverata."
+      },
+      "note": "Partizip II von „verstauben“"
+    },
+    {
+      "id": "spurensuche",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "Spurensuche",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Die Suche nach Hinweisen, um etwas aufzuklären",
+        "tr": "iz sürme, ipucu arama",
+        "en": "search for clues, tracking",
+        "uk": "пошук слідів",
+        "ar": "البحث عن الآثار والأدلة",
+        "it": "ricerca di tracce"
+      },
+      "synonyms": [
+        "die Ermittlung",
+        "die Nachforschung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Kinder gehen im Wald auf Spurensuche.",
+        "tr": "Çocuklar ormanda iz sürmeye çıkıyor.",
+        "en": "The children go looking for clues in the forest.",
+        "uk": "Діти вирушають у ліс на пошуки слідів.",
+        "ar": "يذهب الأطفال إلى الغابة للبحث عن الآثار.",
+        "it": "I bambini vanno nel bosco alla ricerca di tracce."
+      },
+      "note": "auf Spurensuche gehen"
+    },
+    {
+      "id": "knien",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "knien",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "kniet",
+        "praeteritum": "kniete",
+        "perfekt": "hat gekniet"
+      },
+      "meaning": {
+        "de": "Auf den Knien sein oder sich auf die Knie setzen",
+        "tr": "diz çökmek",
+        "en": "to kneel",
+        "uk": "стояти на колінах",
+        "ar": "يجثو",
+        "it": "inginocchiarsi, stare in ginocchio"
+      },
+      "synonyms": [
+        "hocken"
+      ],
+      "antonyms": [
+        "stehen"
+      ],
+      "example": {
+        "de": "Sie kniet auf dem Boden und sucht ihren Ring.",
+        "tr": "Yerde diz çökmüş, yüzüğünü arıyor.",
+        "en": "She is kneeling on the floor looking for her ring.",
+        "uk": "Вона стоїть на колінах на підлозі й шукає свою каблучку.",
+        "ar": "تجثو على الأرض وتبحث عن خاتمها.",
+        "it": "È inginocchiata sul pavimento e cerca il suo anello."
+      },
+      "note": "intransitiv (ohne Objekt); sich hinknien; Perfekt süddt. auch: ist gekniet"
+    },
+    {
+      "id": "murmeln",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "murmeln",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "murmelt",
+        "praeteritum": "murmelte",
+        "perfekt": "hat gemurmelt"
+      },
+      "meaning": {
+        "de": "Leise und undeutlich sprechen",
+        "tr": "mırıldanmak",
+        "en": "to mumble, to murmur",
+        "uk": "бурмотіти",
+        "ar": "يتمتم",
+        "it": "mormorare, borbottare"
+      },
+      "synonyms": [
+        "flüstern",
+        "nuscheln"
+      ],
+      "antonyms": [
+        "schreien",
+        "rufen"
+      ],
+      "example": {
+        "de": "Er murmelte etwas, das ich nicht verstanden habe.",
+        "tr": "Anlamadığım bir şey mırıldandı.",
+        "en": "He mumbled something I didn't understand.",
+        "uk": "Він пробурмотів щось, чого я не зрозумів.",
+        "ar": "تمتم بشيء لم أفهمه.",
+        "it": "Ha mormorato qualcosa che non ho capito."
+      },
+      "note": "etwas (Akk.) murmeln"
+    },
+    {
+      "id": "falle",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "Falle",
+      "type": "noun",
+      "article": "die",
+      "plural": "Fallen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Gerät zum Fangen von Tieren; auch: ein Trick, um jemanden hereinzulegen",
+        "tr": "tuzak, kapan",
+        "en": "trap",
+        "uk": "пастка",
+        "ar": "فخّ، مصيدة",
+        "it": "trappola"
+      },
+      "synonyms": [
+        "der Hinterhalt"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Polizei hat dem Dieb eine Falle gestellt.",
+        "tr": "Polis hırsıza bir tuzak kurdu.",
+        "en": "The police set a trap for the thief.",
+        "uk": "Поліція влаштувала злодієві пастку.",
+        "ar": "نصبت الشرطة فخًّا للص.",
+        "it": "La polizia ha teso una trappola al ladro."
+      },
+      "note": "jemandem (Dat.) eine Falle stellen; in die Falle gehen/tappen"
+    },
+    {
+      "id": "einweihen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "einweihen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "weiht ein",
+        "praeteritum": "weihte ein",
+        "perfekt": "hat eingeweiht"
+      },
+      "meaning": {
+        "de": "Etwas Neues feierlich eröffnen; jemandem ein Geheimnis erzählen",
+        "tr": "açılışını yapmak; (sırrı) paylaşmak, haberdar etmek",
+        "en": "to inaugurate, to open; to let someone in on (a secret)",
+        "uk": "урочисто відкривати; посвячувати (в таємницю)",
+        "ar": "يفتتح؛ يُطلع على (سرّ)",
+        "it": "inaugurare; mettere al corrente"
+      },
+      "synonyms": [
+        "eröffnen",
+        "informieren"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Er hat nur seinen besten Freund in den Plan eingeweiht.",
+        "tr": "Plandan sadece en iyi arkadaşını haberdar etti.",
+        "en": "He only let his best friend in on the plan.",
+        "uk": "Він посвятив у план лише свого найкращого друга.",
+        "ar": "لم يُطلع على الخطة سوى صديقه المفضل.",
+        "it": "Ha messo al corrente del piano solo il suo migliore amico."
+      },
+      "note": "jemanden (Akk.) in etwas (Akk.) einweihen; etwas (Akk.) einweihen (ein Gebäude); die Einweihungsparty"
+    },
+    {
+      "id": "lehnen",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "lehnen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "lehnt",
+        "praeteritum": "lehnte",
+        "perfekt": "hat gelehnt"
+      },
+      "meaning": {
+        "de": "Schräg an etwas stehen; etwas schräg an etwas stellen",
+        "tr": "dayamak, yaslamak; dayanmak",
+        "en": "to lean",
+        "uk": "притуляти; спиратися",
+        "ar": "يسند؛ يتّكئ",
+        "it": "appoggiare; essere appoggiato"
+      },
+      "synonyms": [
+        "anlehnen",
+        "stützen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Das Fahrrad lehnt an der Wand.",
+        "tr": "Bisiklet duvara dayalı duruyor.",
+        "en": "The bicycle is leaning against the wall.",
+        "uk": "Велосипед стоїть, притулений до стіни.",
+        "ar": "الدراجة مسندة إلى الحائط.",
+        "it": "La bicicletta è appoggiata al muro."
+      },
+      "note": "an etwas (Dat.) lehnen (Position); etwas (Akk.) an etwas (Akk.) lehnen; sich an/gegen etwas (Akk.) lehnen"
+    },
+    {
+      "id": "sich-verstecken",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "sich verstecken",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": true,
+      "forms": {
+        "praesens": "versteckt sich",
+        "praeteritum": "versteckte sich",
+        "perfekt": "hat sich versteckt"
+      },
+      "meaning": {
+        "de": "An einen Ort gehen, wo man nicht gesehen wird",
+        "tr": "saklanmak",
+        "en": "to hide (oneself)",
+        "uk": "ховатися",
+        "ar": "يختبئ",
+        "it": "nascondersi"
+      },
+      "synonyms": [
+        "sich verbergen"
+      ],
+      "antonyms": [
+        "sich zeigen"
+      ],
+      "example": {
+        "de": "Die Katze versteckt sich unter dem Bett.",
+        "tr": "Kedi yatağın altına saklanıyor.",
+        "en": "The cat hides under the bed.",
+        "uk": "Кішка ховається під ліжком.",
+        "ar": "تختبئ القطة تحت السرير.",
+        "it": "Il gatto si nasconde sotto il letto."
+      },
+      "note": "sich (Akk.) vor jemandem (Dat.) verstecken; etwas (Akk.) verstecken = verbergen"
+    },
+    {
+      "id": "abwechselnd",
+      "source": "notes",
+      "date": "2026-11-12",
+      "word": "abwechselnd",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Einer nach dem anderen, im Wechsel",
+        "tr": "sırayla, dönüşümlü olarak",
+        "en": "alternately, in turns",
+        "uk": "по черзі, почергово",
+        "ar": "بالتناوب",
+        "it": "a turno, alternativamente"
+      },
+      "synonyms": [
+        "im Wechsel",
+        "nacheinander"
+      ],
+      "antonyms": [
+        "gleichzeitig"
+      ],
+      "example": {
+        "de": "Die Kollegen machen abwechselnd Nachtschicht.",
+        "tr": "Meslektaşlar sırayla gece vardiyası yapıyor.",
+        "en": "The colleagues take turns doing the night shift.",
+        "uk": "Колеги по черзі працюють у нічну зміну.",
+        "ar": "يعمل الزملاء في المناوبة الليلية بالتناوب.",
+        "it": "I colleghi fanno a turno il turno di notte."
+      },
+      "note": "Partizip I von „abwechseln“; meist als Adverb gebraucht"
+    },
+    {
+      "id": "mitbestimmen",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "mitbestimmen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "bestimmt mit",
+        "praeteritum": "bestimmte mit",
+        "perfekt": "hat mitbestimmt"
+      },
+      "meaning": {
+        "de": "Bei einer Entscheidung mitreden und mitentscheiden dürfen",
+        "tr": "karara katılmak, söz sahibi olmak",
+        "en": "to have a say in, to co-determine",
+        "uk": "брати участь у вирішенні",
+        "ar": "يشارك في اتخاذ القرار",
+        "it": "partecipare alle decisioni, codeterminare"
+      },
+      "synonyms": [
+        "mitentscheiden",
+        "mitreden"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Der Betriebsrat darf bei Arbeitszeiten mitbestimmen.",
+        "tr": "İşçi konseyi çalışma saatleri konusunda karara katılabilir.",
+        "en": "The works council has a say in working hours.",
+        "uk": "Виробнича рада має право брати участь у вирішенні питань робочого часу.",
+        "ar": "يحق لمجلس العمال المشاركة في القرار بشأن ساعات العمل.",
+        "it": "Il consiglio aziendale può partecipare alle decisioni sull'orario di lavoro."
+      },
+      "note": "(bei etwas (Dat.)) mitbestimmen; etwas (Akk.) mitbestimmen; Nomen: die Mitbestimmung"
+    },
+    {
+      "id": "interessenvertretung",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Interessenvertretung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Interessenvertretungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Person oder Organisation, die sich für die Interessen einer Gruppe einsetzt",
+        "tr": "çıkar temsilciliği, temsil kuruluşu",
+        "en": "representation of interests, advocacy group",
+        "uk": "представництво інтересів",
+        "ar": "تمثيل المصالح، هيئة تمثيلية",
+        "it": "rappresentanza degli interessi"
+      },
+      "synonyms": [
+        "die Vertretung",
+        "die Lobby"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Der Betriebsrat ist die Interessenvertretung der Arbeitnehmer.",
+        "tr": "İşçi konseyi çalışanların çıkar temsilciliğidir.",
+        "en": "The works council represents the interests of the employees.",
+        "uk": "Виробнича рада є представництвом інтересів працівників.",
+        "ar": "مجلس العمال هو الهيئة الممثلة لمصالح العاملين.",
+        "it": "Il consiglio aziendale è la rappresentanza degli interessi dei lavoratori."
+      },
+      "note": null
+    },
+    {
+      "id": "wenden",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "wenden",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "wendet",
+        "praeteritum": "wendete",
+        "perfekt": "hat gewendet"
+      },
+      "meaning": {
+        "de": "Etwas auf die andere Seite drehen; mit dem Auto umdrehen",
+        "tr": "çevirmek, ters çevirmek; (araçla) geri dönmek",
+        "en": "to turn (over); to turn around (car)",
+        "uk": "перевертати; розвертатися",
+        "ar": "يقلب؛ يستدير (بالسيارة)",
+        "it": "girare, voltare; fare inversione"
+      },
+      "synonyms": [
+        "umdrehen",
+        "drehen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Hier darf man mit dem Auto nicht wenden.",
+        "tr": "Burada arabayla geri dönmek yasaktır.",
+        "en": "You are not allowed to turn around here by car.",
+        "uk": "Тут не можна розвертатися на автомобілі.",
+        "ar": "لا يُسمح بالاستدارة بالسيارة هنا.",
+        "it": "Qui non si può fare inversione con la macchina."
+      },
+      "note": "etwas (Akk.) wenden; auch: wandte – hat gewandt (gehoben, v. a. sich wenden an)"
+    },
+    {
+      "id": "anliegen",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Anliegen",
+      "type": "noun",
+      "article": "das",
+      "plural": "Anliegen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Wunsch oder eine Bitte, die man an jemanden hat",
+        "tr": "istek, talep, mesele",
+        "en": "concern, request, matter",
+        "uk": "прохання, справа",
+        "ar": "طلب، شأن، مسألة",
+        "it": "richiesta, questione, istanza"
+      },
+      "synonyms": [
+        "die Bitte",
+        "der Wunsch"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Mit Ihrem Anliegen wenden Sie sich bitte an die Personalabteilung.",
+        "tr": "Talebinizle ilgili lütfen insan kaynakları departmanına başvurun.",
+        "en": "Please contact the HR department with your request.",
+        "uk": "Зі своїм проханням звертайтеся, будь ласка, до відділу кадрів.",
+        "ar": "يُرجى التوجه بطلبكم إلى قسم شؤون الموظفين.",
+        "it": "Per la sua richiesta si rivolga all'ufficio del personale."
+      },
+      "note": "ein Anliegen an jemanden (Akk.) haben"
+    },
+    {
+      "id": "sich-halten-an",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "sich halten an",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": true,
+      "forms": {
+        "praesens": "hält sich an",
+        "praeteritum": "hielt sich an",
+        "perfekt": "hat sich an … gehalten"
+      },
+      "meaning": {
+        "de": "Eine Regel, Abmachung oder Anweisung befolgen",
+        "tr": "-e uymak, riayet etmek",
+        "en": "to stick to, to comply with",
+        "uk": "дотримуватися",
+        "ar": "يلتزم بـ",
+        "it": "attenersi a, rispettare"
+      },
+      "synonyms": [
+        "befolgen",
+        "einhalten"
+      ],
+      "antonyms": [
+        "verstoßen gegen",
+        "missachten"
+      ],
+      "example": {
+        "de": "Alle Mitarbeiter müssen sich an die Vorschriften halten.",
+        "tr": "Tüm çalışanlar kurallara uymak zorundadır.",
+        "en": "All employees must comply with the regulations.",
+        "uk": "Усі працівники повинні дотримуватися правил.",
+        "ar": "يجب على جميع الموظفين الالتزام باللوائح.",
+        "it": "Tutti i dipendenti devono attenersi alle norme."
+      },
+      "note": "sich (Akk.) an etwas (Akk.) halten"
+    },
+    {
+      "id": "sich-wenden-an",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "sich wenden an",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": true,
+      "forms": {
+        "praesens": "wendet sich an",
+        "praeteritum": "wandte sich an",
+        "perfekt": "hat sich an … gewandt"
+      },
+      "meaning": {
+        "de": "Mit einer Frage oder einem Problem zu jemandem gehen",
+        "tr": "-e başvurmak, danışmak",
+        "en": "to turn to, to contact",
+        "uk": "звертатися до",
+        "ar": "يلجأ إلى، يتوجّه إلى",
+        "it": "rivolgersi a"
+      },
+      "synonyms": [
+        "kontaktieren",
+        "sich richten an"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Bei Problemen können Sie sich jederzeit an den Betriebsrat wenden.",
+        "tr": "Sorun olduğunda her zaman işçi konseyine başvurabilirsiniz.",
+        "en": "If you have problems, you can turn to the works council at any time.",
+        "uk": "У разі проблем ви будь-коли можете звернутися до виробничої ради.",
+        "ar": "يمكنكم في حال وجود مشاكل التوجه إلى مجلس العمال في أي وقت.",
+        "it": "In caso di problemi può rivolgersi in qualsiasi momento al consiglio aziendale."
+      },
+      "note": "sich (Akk.) an jemanden/etwas (Akk.) wenden; auch: wendete sich – hat sich gewendet"
+    },
+    {
+      "id": "unfair-behandelt-werden",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "unfair behandelt werden",
+      "type": "phrase",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Nicht gerecht oder schlechter als andere behandelt werden",
+        "tr": "haksızlığa uğramak, adaletsiz muamele görmek",
+        "en": "to be treated unfairly",
+        "uk": "зазнавати несправедливого ставлення",
+        "ar": "يُعامَل بشكل غير عادل",
+        "it": "essere trattato ingiustamente"
+      },
+      "synonyms": [
+        "benachteiligt werden",
+        "ungerecht behandelt werden"
+      ],
+      "antonyms": [
+        "fair behandelt werden"
+      ],
+      "example": {
+        "de": "Wenn man im Betrieb unfair behandelt wird, kann man sich an den Betriebsrat wenden.",
+        "tr": "İş yerinde haksızlığa uğrayan kişi işçi konseyine başvurabilir.",
+        "en": "If you are treated unfairly at work, you can turn to the works council.",
+        "uk": "Якщо з тобою на підприємстві несправедливо поводяться, можна звернутися до виробничої ради.",
+        "ar": "إذا عومل المرء بشكل غير عادل في الشركة، يمكنه التوجه إلى مجلس العمال.",
+        "it": "Se si viene trattati ingiustamente in azienda, ci si può rivolgere al consiglio aziendale."
+      },
+      "note": "Passiv von „jemanden (Akk.) unfair behandeln“: wird – wurde – ist unfair behandelt worden"
+    },
+    {
+      "id": "anregung",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Anregung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Anregungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Vorschlag oder eine Idee, die jemanden zu etwas motiviert",
+        "tr": "öneri, teşvik, fikir",
+        "en": "suggestion, stimulus, idea",
+        "uk": "пропозиція, стимул",
+        "ar": "اقتراح، حافز",
+        "it": "suggerimento, stimolo, spunto"
+      },
+      "synonyms": [
+        "der Vorschlag",
+        "der Impuls"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Vielen Dank für Ihre Anregungen zum Projekt.",
+        "tr": "Projeyle ilgili önerileriniz için çok teşekkürler.",
+        "en": "Thank you very much for your suggestions on the project.",
+        "uk": "Щиро дякую за ваші пропозиції щодо проєкту.",
+        "ar": "شكرًا جزيلًا على اقتراحاتكم بشأن المشروع.",
+        "it": "Grazie mille per i suoi suggerimenti sul progetto."
+      },
+      "note": "eine Anregung zu etwas (Dat.); Verb: anregen"
+    },
+    {
+      "id": "leitung",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Leitung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Leitungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Die Führung einer Firma oder Abteilung; auch: ein Rohr oder Kabel",
+        "tr": "yönetim, idare; boru hattı, kablo, hat",
+        "en": "management, direction; pipe, line, cable",
+        "uk": "керівництво; трубопровід, лінія",
+        "ar": "إدارة، قيادة؛ أنبوب، خط",
+        "it": "direzione, gestione; tubatura, linea"
+      },
+      "synonyms": [
+        "die Führung",
+        "die Direktion"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Sie hat die Leitung der Abteilung übernommen.",
+        "tr": "Departmanın yönetimini devraldı.",
+        "en": "She has taken over the management of the department.",
+        "uk": "Вона взяла на себе керівництво відділом.",
+        "ar": "تولّت إدارة القسم.",
+        "it": "Ha assunto la direzione del reparto."
+      },
+      "note": "unter der Leitung von + Dat.; die Telefonleitung, die Wasserleitung"
+    },
+    {
+      "id": "beleidigen",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "beleidigen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "beleidigt",
+        "praeteritum": "beleidigte",
+        "perfekt": "hat beleidigt"
+      },
+      "meaning": {
+        "de": "Jemanden mit Worten oder Taten verletzen und kränken",
+        "tr": "hakaret etmek, kırmak",
+        "en": "to insult, to offend",
+        "uk": "ображати",
+        "ar": "يهين، يسيء إلى",
+        "it": "offendere, insultare"
+      },
+      "synonyms": [
+        "kränken",
+        "verletzen"
+      ],
+      "antonyms": [
+        "loben",
+        "respektieren"
+      ],
+      "example": {
+        "de": "Er hat seinen Kollegen vor allen beleidigt.",
+        "tr": "Meslektaşına herkesin önünde hakaret etti.",
+        "en": "He insulted his colleague in front of everyone.",
+        "uk": "Він образив свого колегу при всіх.",
+        "ar": "أهان زميله أمام الجميع.",
+        "it": "Ha insultato il suo collega davanti a tutti."
+      },
+      "note": "jemanden (Akk.) beleidigen"
+    },
+    {
+      "id": "beleidigt",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "beleidigt",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Gekränkt und verärgert, weil jemand etwas Verletzendes gesagt oder getan hat",
+        "tr": "kırgın, alınmış, küs",
+        "en": "offended, hurt",
+        "uk": "ображений",
+        "ar": "مُستاء، مجروح الشعور",
+        "it": "offeso"
+      },
+      "synonyms": [
+        "gekränkt",
+        "eingeschnappt"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Sie ist beleidigt, weil niemand an ihren Geburtstag gedacht hat.",
+        "tr": "Kimse doğum gününü hatırlamadığı için kırgın.",
+        "en": "She is offended because nobody remembered her birthday.",
+        "uk": "Вона ображена, бо ніхто не згадав про її день народження.",
+        "ar": "إنها مستاءة لأن أحدًا لم يتذكر عيد ميلادها.",
+        "it": "È offesa perché nessuno si è ricordato del suo compleanno."
+      },
+      "note": "Partizip II von „beleidigen“; beleidigt sein (wegen + Gen.)"
+    },
+    {
+      "id": "zickig",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "zickig",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "(ugs.) launisch, schwierig und schnell beleidigt",
+        "tr": "huysuz, kaprisli, nazlı",
+        "en": "bitchy, moody, difficult",
+        "uk": "примхливий, вередливий",
+        "ar": "متقلّب المزاج، نكِد",
+        "it": "lunatico, isterico, scorbutico"
+      },
+      "synonyms": [
+        "launisch",
+        "schwierig"
+      ],
+      "antonyms": [
+        "umgänglich",
+        "entspannt"
+      ],
+      "example": {
+        "de": "Warum bist du heute so zickig?",
+        "tr": "Bugün neden bu kadar huysuzsun?",
+        "en": "Why are you so moody today?",
+        "uk": "Чому ти сьогодні така вередлива?",
+        "ar": "لماذا أنتِ متقلبة المزاج هكذا اليوم؟",
+        "it": "Perché sei così lunatica oggi?"
+      },
+      "note": "umgangssprachlich, abwertend; meist über Frauen gesagt; Nomen: die Zicke"
+    },
+    {
+      "id": "ergaenzen",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "ergänzen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "ergänzt",
+        "praeteritum": "ergänzte",
+        "perfekt": "hat ergänzt"
+      },
+      "meaning": {
+        "de": "Etwas Fehlendes hinzufügen, damit etwas vollständig wird",
+        "tr": "tamamlamak, eklemek",
+        "en": "to complement, to add, to supplement",
+        "uk": "доповнювати",
+        "ar": "يُكمل، يضيف",
+        "it": "integrare, completare, aggiungere"
+      },
+      "synonyms": [
+        "hinzufügen",
+        "vervollständigen"
+      ],
+      "antonyms": [
+        "streichen",
+        "kürzen"
+      ],
+      "example": {
+        "de": "Ich möchte noch etwas zu meinem Vorredner ergänzen.",
+        "tr": "Benden önce konuşan kişiye bir şey eklemek istiyorum.",
+        "en": "I would like to add something to what the previous speaker said.",
+        "uk": "Я хотів би дещо доповнити до слів попереднього промовця.",
+        "ar": "أودّ أن أضيف شيئًا إلى ما قاله المتحدث السابق.",
+        "it": "Vorrei aggiungere qualcosa a quanto detto dall'oratore precedente."
+      },
+      "note": "etwas (Akk.) (um etwas (Akk.)) ergänzen; sich (gegenseitig) ergänzen"
+    },
+    {
+      "id": "bestechung",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Bestechung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Bestechungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Das Geben von Geld oder Geschenken, damit jemand etwas Unerlaubtes tut",
+        "tr": "rüşvet (verme)",
+        "en": "bribery",
+        "uk": "хабарництво, підкуп",
+        "ar": "رشوة",
+        "it": "corruzione"
+      },
+      "synonyms": [
+        "die Korruption"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Der Beamte wurde wegen Bestechung verurteilt.",
+        "tr": "Memur rüşvet nedeniyle mahkûm edildi.",
+        "en": "The official was convicted of bribery.",
+        "uk": "Чиновника засудили за хабарництво.",
+        "ar": "أُدين الموظف بتهمة الرشوة.",
+        "it": "Il funzionario è stato condannato per corruzione."
+      },
+      "note": "Verb: jemanden (Akk.) bestechen; bestechlich = korrupt"
+    },
+    {
+      "id": "beleidigung",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Beleidigung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Beleidigungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Äußerung oder Handlung, die jemanden kränkt",
+        "tr": "hakaret",
+        "en": "insult, offence",
+        "uk": "образа",
+        "ar": "إهانة",
+        "it": "insulto, offesa"
+      },
+      "synonyms": [
+        "die Kränkung",
+        "die Beschimpfung"
+      ],
+      "antonyms": [
+        "das Kompliment",
+        "das Lob"
+      ],
+      "example": {
+        "de": "Eine Beleidigung am Arbeitsplatz kann zur Abmahnung führen.",
+        "tr": "İş yerinde hakaret uyarı cezasına yol açabilir.",
+        "en": "An insult in the workplace can lead to a formal warning.",
+        "uk": "Образа на робочому місці може призвести до догани.",
+        "ar": "قد تؤدي الإهانة في مكان العمل إلى إنذار رسمي.",
+        "it": "Un insulto sul posto di lavoro può portare a un richiamo."
+      },
+      "note": null
+    },
+    {
+      "id": "kennzeichnen",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "kennzeichnen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "kennzeichnet",
+        "praeteritum": "kennzeichnete",
+        "perfekt": "hat gekennzeichnet"
+      },
+      "meaning": {
+        "de": "Etwas mit einem Zeichen markieren; typisch für etwas sein",
+        "tr": "işaretlemek, etiketlemek; karakterize etmek",
+        "en": "to mark, to label; to characterize",
+        "uk": "позначати, маркувати; характеризувати",
+        "ar": "يُعلّم، يضع علامة؛ يميّز",
+        "it": "contrassegnare, etichettare; caratterizzare"
+      },
+      "synonyms": [
+        "markieren",
+        "beschriften"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Gefährliche Stoffe müssen deutlich gekennzeichnet werden.",
+        "tr": "Tehlikeli maddeler açıkça işaretlenmelidir.",
+        "en": "Hazardous substances must be clearly labelled.",
+        "uk": "Небезпечні речовини мають бути чітко позначені.",
+        "ar": "يجب وضع علامات واضحة على المواد الخطرة.",
+        "it": "Le sostanze pericolose devono essere chiaramente contrassegnate."
+      },
+      "note": "etwas (Akk.) (als etwas (Akk.)) kennzeichnen; untrennbar; Nomen: die Kennzeichnung, das Kennzeichen"
+    },
+    {
+      "id": "schweigepflicht",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Schweigepflicht",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Die Pflicht, über bestimmte Informationen nicht zu sprechen",
+        "tr": "sır saklama yükümlülüğü, gizlilik yükümlülüğü",
+        "en": "duty of confidentiality",
+        "uk": "обов'язок зберігати таємницю",
+        "ar": "واجب الحفاظ على السرية",
+        "it": "obbligo di riservatezza, segreto professionale"
+      },
+      "synonyms": [
+        "die Verschwiegenheitspflicht",
+        "die Geheimhaltung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Ärzte und Betriebsräte unterliegen der Schweigepflicht.",
+        "tr": "Doktorlar ve işçi konseyi üyeleri sır saklama yükümlülüğüne tabidir.",
+        "en": "Doctors and works council members are bound by a duty of confidentiality.",
+        "uk": "Лікарі та члени виробничої ради зобов'язані зберігати таємницю.",
+        "ar": "يخضع الأطباء وأعضاء مجلس العمال لواجب الحفاظ على السرية.",
+        "it": "Medici e membri del consiglio aziendale sono tenuti all'obbligo di riservatezza."
+      },
+      "note": "der Schweigepflicht (Dat.) unterliegen; die Schweigepflicht verletzen"
+    },
+    {
+      "id": "verstossen",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "verstoßen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "verstößt gegen",
+        "praeteritum": "verstieß gegen",
+        "perfekt": "hat gegen … verstoßen"
+      },
+      "meaning": {
+        "de": "Eine Regel oder ein Gesetz nicht beachten",
+        "tr": "ihlal etmek, aykırı davranmak",
+        "en": "to violate, to breach, to infringe",
+        "uk": "порушувати",
+        "ar": "يخالف، ينتهك",
+        "it": "violare, contravvenire"
+      },
+      "synonyms": [
+        "missachten",
+        "übertreten"
+      ],
+      "antonyms": [
+        "sich halten an",
+        "einhalten"
+      ],
+      "example": {
+        "de": "Wer gegen die Schweigepflicht verstößt, kann gekündigt werden.",
+        "tr": "Gizlilik yükümlülüğünü ihlal eden kişi işten çıkarılabilir.",
+        "en": "Anyone who breaches the duty of confidentiality may be dismissed.",
+        "uk": "Того, хто порушує обов'язок зберігати таємницю, можуть звільнити.",
+        "ar": "من يخالف واجب السرية قد يُفصل من العمل.",
+        "it": "Chi viola l'obbligo di riservatezza può essere licenziato."
+      },
+      "note": "gegen etwas (Akk.) verstoßen; jemanden (Akk.) verstoßen = aus der Familie/Gruppe ausschließen; Nomen: der Verstoß"
+    },
+    {
+      "id": "eigentum",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Eigentum",
+      "type": "noun",
+      "article": "das",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Das, was einer Person rechtlich gehört",
+        "tr": "mülk, mülkiyet",
+        "en": "property, ownership",
+        "uk": "власність",
+        "ar": "ملكية، ممتلكات",
+        "it": "proprietà"
+      },
+      "synonyms": [
+        "der Besitz",
+        "das Vermögen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Der Laptop ist Eigentum der Firma.",
+        "tr": "Dizüstü bilgisayar şirketin mülküdür.",
+        "en": "The laptop is the property of the company.",
+        "uk": "Ноутбук є власністю компанії.",
+        "ar": "الحاسوب المحمول ملك للشركة.",
+        "it": "Il portatile è di proprietà dell'azienda."
+      },
+      "note": "geistiges Eigentum; der Eigentümer / die Eigentümerin"
+    },
+    {
+      "id": "juristisch",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "juristisch",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Das Recht oder die Rechtswissenschaft betreffend",
+        "tr": "hukuki",
+        "en": "legal, juridical",
+        "uk": "юридичний",
+        "ar": "قانوني",
+        "it": "giuridico, legale"
+      },
+      "synonyms": [
+        "rechtlich"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Bei diesem Problem brauchen wir juristischen Rat.",
+        "tr": "Bu sorunda hukuki danışmanlığa ihtiyacımız var.",
+        "en": "We need legal advice on this problem.",
+        "uk": "У цій проблемі нам потрібна юридична консультація.",
+        "ar": "نحتاج إلى استشارة قانونية بشأن هذه المشكلة.",
+        "it": "Per questo problema abbiamo bisogno di una consulenza legale."
+      },
+      "note": "die juristische Person = Firma, Verein; der Jurist = Rechtswissenschaftler"
+    },
+    {
+      "id": "bekannt-geben",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "bekannt geben",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "gibt bekannt",
+        "praeteritum": "gab bekannt",
+        "perfekt": "hat bekannt gegeben"
+      },
+      "meaning": {
+        "de": "Etwas offiziell mitteilen, sodass alle es wissen",
+        "tr": "duyurmak, ilan etmek",
+        "en": "to announce, to make known",
+        "uk": "оголошувати",
+        "ar": "يعلن",
+        "it": "annunciare, rendere noto"
+      },
+      "synonyms": [
+        "mitteilen",
+        "verkünden",
+        "veröffentlichen"
+      ],
+      "antonyms": [
+        "verschweigen",
+        "geheim halten"
+      ],
+      "example": {
+        "de": "Die Geschäftsleitung hat die neuen Arbeitszeiten bekannt gegeben.",
+        "tr": "Yönetim yeni çalışma saatlerini duyurdu.",
+        "en": "The management has announced the new working hours.",
+        "uk": "Керівництво оголосило новий робочий час.",
+        "ar": "أعلنت الإدارة عن ساعات العمل الجديدة.",
+        "it": "La direzione ha annunciato i nuovi orari di lavoro."
+      },
+      "note": "(jemandem (Dat.)) etwas (Akk.) bekannt geben; auch: bekanntgeben; Nomen: die Bekanntgabe"
+    },
+    {
+      "id": "haltung-gegen",
+      "source": "notes",
+      "date": "2026-11-16",
+      "word": "Haltung gegen",
+      "type": "phrase",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine klare Meinung oder Position gegen etwas haben und zeigen",
+        "tr": "-e karşı tutum, karşı duruş",
+        "en": "stance against, attitude against",
+        "uk": "позиція проти",
+        "ar": "موقف ضدّ",
+        "it": "presa di posizione contro"
+      },
+      "synonyms": [
+        "die Einstellung",
+        "der Standpunkt"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Das Unternehmen zeigt eine klare Haltung gegen Diskriminierung.",
+        "tr": "Şirket ayrımcılığa karşı net bir tutum sergiliyor.",
+        "en": "The company takes a clear stance against discrimination.",
+        "uk": "Компанія займає чітку позицію проти дискримінації.",
+        "ar": "تُبدي الشركة موقفًا واضحًا ضد التمييز.",
+        "it": "L'azienda assume una chiara posizione contro la discriminazione."
+      },
+      "note": "eine (klare) Haltung gegen etwas (Akk.) zeigen / einnehmen; die Haltung gegenüber jemandem (Dat.)"
     }
   ]
 }

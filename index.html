@@ -18,6 +18,8 @@
       --adjective: #69fa94;
       --adverb: #e1baff;
       --phrase: #ffc48a;
+      --conjunction: #9fe3d6;
+      --preposition: #e3cfa6;
       --good: #2e9e4f;
       --medium: #c98a00;
       --weak: #d93025;
@@ -335,6 +337,8 @@
     #quiz .question[data-type="adjective"] { --card-bg: var(--adjective); }
     #quiz .question[data-type="adverb"] { --card-bg: var(--adverb); }
     #quiz .question[data-type="phrase"] { --card-bg: var(--phrase); }
+    #quiz .question[data-type="conjunction"] { --card-bg: var(--conjunction); }
+    #quiz .question[data-type="preposition"] { --card-bg: var(--preposition); }
     #quiz .question { position: relative; cursor: pointer; }
     #quiz .question .word { padding-right: 36px; }
     #quiz .question .info {
@@ -581,6 +585,8 @@
     .card[data-type="adjective"] { --card-bg: var(--adjective); }
     .card[data-type="adverb"] { --card-bg: var(--adverb); }
     .card[data-type="phrase"] { --card-bg: var(--phrase); }
+    .card[data-type="conjunction"] { --card-bg: var(--conjunction); }
+    .card[data-type="preposition"] { --card-bg: var(--preposition); }
 
     /* In the Gelernt list the frame shows how well a word is known from the quiz. */
     .card[data-level] .face { border-width: 5px; border-style: solid; }
@@ -789,6 +795,8 @@
       adjective: "Adj.",
       adverb: "Adv.",
       phrase: "Phrase",
+      conjunction: "Konj.",
+      preposition: "Präp.",
     };
     const LANGUAGES = {
       tr: { flip: "Türkçe için dokun 👆", back: "Almancaya dönmek için dokun", empty: "Henüz kaydedilmiş kelime yok. Kartlardaki ☆ ile kaydedebilirsin.", emptyBook: "Kitaptan henüz kelime eklenmedi.", noMatch: "Aramana uyan kelime yok.", emptyLearned: "Henüz ezberlenmiş kelime yok. Kartlardaki ✓ ile işaretleyebilirsin.", emptyLevel: "Bu seviyede henüz kelime yok.", emptyPlay: "Önce birkaç kelimeyi ✓ ile ezberlendi olarak işaretle, sonra burada oynayabilirsin.", correct: "Doğru!", wrong: "Yanlış.", next: "Sonraki", timesCorrect: "doğru", allDone: "Bütün ezberlenmiş kelimeler en az 10 kez doğru cevaplandı. 🎉", reviewDone: "Bugünlük bu kadar! Bir sonraki girişte yeni hatırlatma soruları gelecek.", reviewEmpty: "Henüz 10 kez doğru cevaplanmış kelime yok. Jetzt spielen'de 10 doğruya ulaşan kelimeler burada tekrar sorulur.", verbsDone: "Bütün fiiller 7 kez doğru cevaplandı. Verben Schreiben'de yazarak devam et. ✍️", verbsEmpty: "verbs.json yüklenemedi.", verbsLeft: "fiil kaldı", check: "Kontrol et", writeEmpty: "Henüz Verben Formen'de 7 kez doğru cevaplanmış fiil yok. 7 doğruya ulaşan fiiller burada yazarak sorulur.", writeDone: "Bütün fiiller tamamlandı: her biri 3 kez doğru yazıldı. 🎉", gapDone: "Bugünlük bu kadar! Bir sonraki girişte yeni boşluk doldurma soruları gelecek.", gapEmpty: "Henüz 10 kez doğru cevaplanmış kelime yok. Jetzt spielen'de 10 doğruya ulaşan kelimeler burada örnek cümlelerinde boşluk doldurma olarak sorulur.", articleDone: "Bugünlük bu kadar! Bir sonraki girişte yeni artikel soruları gelecek.", articleEmpty: "Henüz artikeli olan isim yok." },
