@@ -4,7 +4,15 @@ import { test } from "node:test";
 import { openApp } from "./harness.mjs";
 
 const WINDOW_MAX = 5;  // the current card plus two on each side
-const settle = ", new Promise((r) => setTimeout(r, 300))";
+// Appended to an action: waits for its scrolling to end, i.e. until the app's current card is the one in view.
+const settle = `, new Promise((resolve) => {
+  const deadline = Date.now() + 5000;
+  setTimeout(function check() {
+    const inView = Math.round(track.scrollLeft / track.clientWidth);
+    if (!slides.length || inView === current || Date.now() > deadline) setTimeout(resolve, 100);
+    else setTimeout(check, 50);
+  }, 300);
+})`;
 const filled = "slides[current].querySelector('.card') !== null";
 const builtCards = "track.querySelectorAll('.card').length";
 
