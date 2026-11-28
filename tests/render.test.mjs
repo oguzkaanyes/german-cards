@@ -62,3 +62,92 @@ test("arama sonucu boşalıp geri gelince deste çalışır", () => withApp({}, 
   assert.equal(await app.evaluate("slides.length"), total);
   assert.equal(await app.evaluate(filled), true);
 }));
+
+const learnCurrent = "slides[current].querySelector('.learn').click()" + settle;
+const firstIds = (n) => "slides.slice(0, " + n + ").map((s) => s.dataset.id)";
+
+test("öğrenildi işaretlemek desteyi yeniden kurmaz", () => withApp({}, async (app) => {
+  await app.evaluate("goTo(10, false)" + settle);
+  const before = await app.evaluate("({ total: slides.length, id: currentId(), next: slides[11].dataset.id })");
+  await app.evaluate("slides[0].dataset.mark = 'kept'");
+  await app.evaluate(learnCurrent);
+  assert.equal(await app.evaluate("slides.length"), before.total - 1);
+  assert.equal(await app.evaluate("track.children.length"), before.total - 1);
+  assert.equal(await app.evaluate("currentId()"), before.next);
+  assert.equal(await app.evaluate(filled), true);
+  assert.equal(await app.evaluate("slides[0].dataset.mark"), "kept");  // the same DOM node is still there
+  assert.equal(await app.evaluate("learned.has(" + JSON.stringify(before.id) + ")"), true);
+  assert.equal(await app.evaluate("counter.textContent"), "11 / " + (before.total - 1));
+  assert.equal(await app.evaluate("learnedCount.textContent.trim()"), "1");
+  assert.equal(await app.evaluate("localStorage.getItem('wortkarten:lastCardId:notes')"), before.next);
+  assert.equal(await app.evaluate("Math.round(track.scrollLeft / track.clientWidth)"), 10);
+}));
+
+test("son kart işaretlenince bir öncekine düşer", () => withApp({}, async (app) => {
+  await app.evaluate("lastBtn.click()" + settle);
+  const before = await app.evaluate("({ total: slides.length, previous: slides[slides.length - 2].dataset.id })");
+  await app.evaluate("slides[0].dataset.mark = 'kept'");
+  await app.evaluate(learnCurrent);
+  assert.equal(await app.evaluate("current"), before.total - 2);
+  assert.equal(await app.evaluate("currentId()"), before.previous);
+  assert.equal(await app.evaluate(filled), true);
+  assert.equal(await app.evaluate("slides[0].dataset.mark"), "kept");
+}));
+
+test("tek kalan kart işaretlenince boş durum mesajı çıkar", async () => {
+  let ids;
+  await withApp({}, async (app) => { ids = await app.evaluate(firstIds(1)); });
+  const storage = { "wortkarten:lang": "tr", "wortkarten:saved": JSON.stringify(ids) };
+  await withApp({ storage }, async (app) => {
+    await app.evaluate("document.querySelector('[data-tab=saved]').click()" + settle);
+    assert.equal(await app.evaluate("slides.length"), 1);
+    await app.evaluate(learnCurrent);
+    assert.equal(await app.evaluate("slides.length"), 0);
+    assert.equal(await app.evaluate("emptyBox.hidden"), false);
+    assert.equal(await app.evaluate("emptyBox.textContent.length > 0"), true);
+    assert.equal(await app.evaluate("track.hidden"), true);
+    assert.equal(await app.evaluate("nav.hidden"), true);
+  });
+});
+
+test("işaretlemeden sonra filtre menüsü sayıları güncellenir", () => withApp({}, async (app) => {
+  const total = await app.evaluate("slides.length");
+  assert.equal(await app.evaluate("filterList.querySelector('.badge').textContent"), String(total));
+  await app.evaluate(learnCurrent);
+  assert.equal(await app.evaluate("filterList.querySelector('.badge').textContent"), String(total - 1));
+}));
+
+test("filtredeki son kart işaretlenince tüm deste gösterilir", async () => {
+  let day, total;
+  await withApp({}, async (app) => {
+    total = await app.evaluate("slides.length");
+    day = await app.evaluate("[...countBy(tabCards(), dateKey)].sort((a, b) => a[1] - b[1])[0]");
+  });
+  const storage = { "wortkarten:lang": "tr", "wortkarten:filter:notes": day[0] };
+  await withApp({ storage }, async (app) => {
+    assert.equal(await app.evaluate("slides.length"), day[1]);
+    for (let i = 0; i < day[1]; i++) await app.evaluate(learnCurrent);
+    assert.equal(await app.evaluate("filter"), "");
+    assert.equal(await app.evaluate("slides.length"), total - day[1]);
+    assert.equal(await app.evaluate(filled), true);
+    assert.equal(await app.evaluate("emptyBox.hidden"), true);
+  });
+});
+
+test("Gemerkt sekmesinde kaydı kaldırmak yalnızca o kartı çıkarır", async () => {
+  let ids;
+  await withApp({}, async (app) => { ids = await app.evaluate(firstIds(5)); });
+  const storage = { "wortkarten:lang": "tr", "wortkarten:saved": JSON.stringify(ids) };
+  await withApp({ storage }, async (app) => {
+    await app.evaluate("document.querySelector('[data-tab=saved]').click()" + settle);
+    assert.equal(await app.evaluate("slides.length"), 5);
+    await app.evaluate("slides[0].dataset.mark = 'kept'");
+    await app.evaluate("goTo(2, false)" + settle);
+    const next = await app.evaluate("slides[3].dataset.id");
+    await app.evaluate("slides[current].querySelector('.save').click()" + settle);
+    assert.equal(await app.evaluate("slides.length"), 4);
+    assert.equal(await app.evaluate("currentId()"), next);
+    assert.equal(await app.evaluate("slides[0].dataset.mark"), "kept");
+    assert.equal(await app.evaluate("savedCount.textContent.trim()"), "4");
+  });
+});

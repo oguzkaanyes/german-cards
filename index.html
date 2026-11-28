@@ -2364,6 +2364,52 @@
       if (e.target === detailBox) closeDetail();
     });
 
+    // Rebuilds the filter menu (its word counts follow the learned and saved marks) and names the filter in the search box.
+    function buildFilters() {
+      const filterLabel = buildFilterMenu();
+      searchInput.placeholder = "Suchen · " + TAB_LABELS[tab] + (filterLabel ? " · " + filterLabel : "");
+    }
+
+    // Shows the track, or the message for an empty deck. Returns whether the deck is empty.
+    function showDeckState() {
+      const empty = slides.length === 0;
+      track.hidden = empty;
+      nav.hidden = empty;
+      emptyBox.hidden = !empty;
+      const texts = LANGUAGES[lang];
+      emptyBox.textContent = !empty ? "" : query ? texts.noMatch : filter.startsWith("level:") ? texts.emptyLevel
+        : tab === "book" ? texts.emptyBook
+        : tab === "learned" ? texts.emptyLearned : texts.empty;
+      emptyBox.dir = LANGUAGES[lang].rtl ? "rtl" : "";
+      return empty;
+    }
+
+    // Takes one card out of the deck without rebuilding the others, landing on the card after it
+    // (or the one before, at the end).
+    function removeSlide(id) {
+      const index = slides.findIndex((s) => s.dataset.id === id);
+      if (index < 0) return;
+      const chosen = filter;
+      buildFilters();
+      if (filter !== chosen) {
+        // That was the last card of the chosen day or chapter, so the filter fell back to the whole tab.
+        render(null);
+      } else {
+        slides[index].remove();
+        slides.splice(index, 1);
+        deck.splice(index, 1);
+        target = null;
+        updateSavedCount();
+        if (!showDeckState()) {
+          current = Math.min(index, slides.length - 1);
+          track.scrollLeft = current * track.clientWidth;
+          updateWindow();
+          updateNav();
+        }
+      }
+      writeStorage(KEYS.position(tab), currentId() || "");
+    }
+
     // Rebuilds the slides for the current tab and language, opening the card with startId if present.
     function render(startId) {
       tabButtons.forEach((b) => b.setAttribute("aria-current", String(b.dataset.tab === tab)));
@@ -2382,8 +2428,7 @@
       }
       quizBox.hidden = true;
 
-      const filterLabel = buildFilterMenu();
-      searchInput.placeholder = "Suchen · " + TAB_LABELS[tab] + (filterLabel ? " · " + filterLabel : "");
+      buildFilters();
       deck = tabCards().filter((c) => matchesFilter(c) && matchesSearch(c));
 
       track.textContent = "";
@@ -2397,16 +2442,7 @@
       slides.forEach((slide) => fragment.appendChild(slide));
       track.appendChild(fragment);
 
-      const empty = slides.length === 0;
-      track.hidden = empty;
-      nav.hidden = empty;
-      emptyBox.hidden = !empty;
-      const texts = LANGUAGES[lang];
-      emptyBox.textContent = !empty ? "" : query ? texts.noMatch : filter.startsWith("level:") ? texts.emptyLevel
-        : tab === "book" ? texts.emptyBook
-        : tab === "learned" ? texts.emptyLearned : texts.empty;
-      emptyBox.dir = LANGUAGES[lang].rtl ? "rtl" : "";
-      if (empty) return;
+      if (showDeckState()) return;
 
       const found = slides.findIndex((s) => s.dataset.id && s.dataset.id === startId);
       current = found >= 0 ? found : 0;
@@ -2425,10 +2461,7 @@
       writeStorage(KEYS.saved, JSON.stringify([...saved]));
 
       if (tab === "saved" && !saved.has(id)) {
-        // The card leaves this deck: land on the card after it (or the one before, at the end).
-        const neighbour = slides[current + 1] || slides[current - 1];
-        render(neighbour ? neighbour.dataset.id : null);
-        writeStorage(KEYS.position(tab), currentId() || "");
+        removeSlide(id);  // the card leaves this deck
         return;
       }
 
@@ -2437,17 +2470,12 @@
       updateSavedCount();
     }
 
-    // Marking or unmarking always moves the card to the other list, so it leaves this deck:
-    // land on the card after it (or the one before, at the end).
+    // Marking or unmarking always moves the card to the other list, so it leaves this deck.
     function toggleLearned(id) {
       if (learned.has(id)) learned.delete(id);
       else learned.add(id);
       writeStorage(KEYS.learned, JSON.stringify([...learned]));
-
-      const index = slides.findIndex((s) => s.dataset.id === id);
-      const neighbour = slides[index + 1] || slides[index - 1];
-      render(neighbour ? neighbour.dataset.id : null);
-      writeStorage(KEYS.position(tab), currentId() || "");
+      removeSlide(id);
     }
 
     function setCurrent(index) {
