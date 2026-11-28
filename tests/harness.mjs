@@ -27,7 +27,7 @@ function firstMatch(stream, regex, what) {
   });
 }
 
-export async function openApp({ storage = { "wortkarten:lang": "tr" }, waitFor = "!topbar.hidden" } = {}) {
+export async function openApp({ storage = { "wortkarten:lang": "tr" }, waitFor = "!topbar.hidden", blocked = [] } = {}) {
   const profile = mkdtempSync(join(tmpdir(), "wortkarten-test-"));
   const server = spawn("python3", ["-u", "-m", "http.server", "0", "--bind", "127.0.0.1"], { cwd: ROOT });
   const chrome = spawn(CHROME, [
@@ -41,7 +41,8 @@ export async function openApp({ storage = { "wortkarten:lang": "tr" }, waitFor =
     chrome.kill();
     server.kill();
     await new Promise((resolve) => (chrome.exitCode == null ? chrome.once("exit", resolve) : resolve()));
-    rmSync(profile, { recursive: true, force: true, maxRetries: 5 });
+    // Chrome's helper processes can still be writing to the profile for a moment; leftovers in the temp folder are harmless.
+    try { rmSync(profile, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 }); } catch (e) {}
   }
 
   try {
@@ -85,7 +86,7 @@ export async function openApp({ storage = { "wortkarten:lang": "tr" }, waitFor =
     ({ sessionId } = await send("Target.attachToTarget", { targetId, flatten: true }));
     await send("Page.enable");
     await send("Network.enable");
-    await send("Network.setBlockedURLs", { urls: BLOCKED });
+    await send("Network.setBlockedURLs", { urls: [...BLOCKED, ...blocked] });
     await send("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true });
     await send("Page.addScriptToEvaluateOnNewDocument", {
       source: "for (const [k, v] of Object.entries(" + JSON.stringify(storage) + ")) localStorage.setItem(k, v);",

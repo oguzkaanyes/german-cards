@@ -151,3 +151,18 @@ test("Gemerkt sekmesinde kaydı kaldırmak yalnızca o kartı çıkarır", async
     assert.equal(await app.evaluate("savedCount.textContent.trim()"), "4");
   });
 });
+
+test("cards.json ve verbs.json paralel istenir", () => withApp({}, async (app) => {
+  const cards = app.requests.find((r) => r.url.endsWith("/cards.json"));
+  const verbs = app.requests.find((r) => r.url.endsWith("/verbs.json"));
+  assert.ok(cards.finishedAt != null);
+  assert.ok(verbs.startedAt < cards.finishedAt);
+}));
+
+test("cards.json yüklenemezse hata mesajı görünür", async () => {
+  const options = { waitFor: "document.body.innerText.includes('cards.json')", blocked: ["*cards.json*"] };
+  await withApp(options, async (app) => {
+    assert.equal(await app.evaluate("document.body.innerText.includes('cards.json yüklenemedi')"), true);
+    assert.equal(await app.evaluate("topbar.hidden"), true);
+  });
+});

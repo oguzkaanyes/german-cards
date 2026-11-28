@@ -2599,11 +2599,24 @@
         return;
       }
 
+      // The cards, the verbs and this user's progress don't depend on each other, so they load side by side.
+      const cardsLoad = fetch("cards.json", { cache: "no-store" }).then((res) => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.text();
+      });
+      const verbsLoad = fetch("verbs.json", { cache: "no-store" }).then((res) => {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      });
+      verbsLoad.catch(() => {});
+      // A new device has to be asked for a nickname; that waits until the cards are known to be fine,
+      // so the question never covers a loading error.
+      const userLoad = readStorage(KEYS.nickname) ? connectUser() : null;
+      if (userLoad) userLoad.catch(() => {});
+
       let data;
       try {
-        const res = await fetch("cards.json", { cache: "no-store" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const text = await res.text();
+        const text = await cardsLoad;
         try {
           data = JSON.parse(text);
         } catch (e) {
@@ -2618,9 +2631,7 @@
       allCards = (Array.isArray(data && data.cards) ? data.cards : [])
         .filter((card) => card && typeof card === "object");
       try {
-        const res = await fetch("verbs.json", { cache: "no-store" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const verbs = (await res.json()).verbs;
+        const verbs = (await verbsLoad).verbs;
         allVerbs = (Array.isArray(verbs) ? verbs : [])
           .filter((v) => v && v.id && v.infinitiv && v.praeteritum && v.partizip2);
       } catch (e) {}
@@ -2629,7 +2640,7 @@
         return;
       }
 
-      await connectUser();
+      await (userLoad || connectUser());
       if (!loadPrefs()) {
         lang = await askLanguage();
         writeStorage(KEYS.lang, lang);
