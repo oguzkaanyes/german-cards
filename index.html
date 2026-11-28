@@ -894,7 +894,9 @@
 
     let allCards = [];
     let allVerbs = [];  // verbs.json: only for the Verben Formen test, never shown as cards
-    let slides = [];
+    let slides = [];  // one .slide per card of the deck; only those around the current card hold a built card
+    let deck = [];    // the cards behind the slides, in the same order
+    const WINDOW = 2; // how many cards on each side of the current one are kept built
     let current = 0;
     // Where a button/key press is heading, so rapid taps add up before the smooth scroll lands.
     let target = null;
@@ -1367,7 +1369,7 @@
     }
 
     function resetSlide(slide) {
-      if (!slide) return;
+      if (!slide || !slide.firstChild) return;
       slide.querySelector(".card").classList.remove("flipped");
       const content = slide.querySelector(".front .content");
       content.scrollTop = 0;
@@ -1379,8 +1381,29 @@
       content.classList.toggle("has-more", more);
     }
 
-    function updateAllFades() {
-      slides.forEach((slide) => updateFade(slide.querySelector(".front .content")));
+    // Building every card of a long deck is what made the app stutter, so a slide stays an empty box
+    // (it still takes its place in the track) until the reader gets near it.
+    function fillSlide(index) {
+      const slide = slides[index];
+      if (!slide || slide.firstChild) return;
+      slide.appendChild(buildCard(deck[index]).firstChild);
+    }
+
+    function emptySlide(index) {
+      const slide = slides[index];
+      if (slide) slide.textContent = "";
+    }
+
+    // Builds the cards around the current one, drops the ones left behind and refreshes the built cards' fades.
+    function updateWindow() {
+      track.querySelectorAll(".slide > .card").forEach((card) => {
+        const index = slides.indexOf(card.parentNode);
+        if (Math.abs(index - current) > WINDOW) emptySlide(index);
+      });
+      for (let i = current - WINDOW; i <= current + WINDOW; i++) {
+        fillSlide(i);
+        if (slides[i]) updateFade(slides[i].querySelector(".front .content"));
+      }
     }
 
     function updateSavedCount() {
@@ -2351,6 +2374,7 @@
         filterList.remove();
         track.textContent = "";
         slides = [];
+        deck = [];
         track.hidden = true;
         nav.hidden = true;
         renderQuiz();
@@ -2360,11 +2384,15 @@
 
       const filterLabel = buildFilterMenu();
       searchInput.placeholder = "Suchen · " + TAB_LABELS[tab] + (filterLabel ? " · " + filterLabel : "");
-      const deck = tabCards().filter((c) => matchesFilter(c) && matchesSearch(c));
+      deck = tabCards().filter((c) => matchesFilter(c) && matchesSearch(c));
 
       track.textContent = "";
       target = null;
-      slides = deck.map(buildCard);
+      slides = deck.map((card) => {
+        const slide = el("div", "slide");
+        slide.dataset.id = card.id || "";
+        return slide;
+      });
       const fragment = document.createDocumentFragment();
       slides.forEach((slide) => fragment.appendChild(slide));
       track.appendChild(fragment);
@@ -2384,7 +2412,7 @@
       current = found >= 0 ? found : 0;
       updateNav();
       track.scrollLeft = current * track.clientWidth;
-      updateAllFades();
+      updateWindow();
     }
 
     function currentId() {
@@ -2405,7 +2433,7 @@
       }
 
       const slide = slides.find((s) => s.dataset.id === id);
-      if (slide) setSaveButton(slide.querySelector(".save"), saved.has(id));
+      if (slide && slide.firstChild) setSaveButton(slide.querySelector(".save"), saved.has(id));
       updateSavedCount();
     }
 
@@ -2427,6 +2455,7 @@
       resetSlide(slides[current]);
       current = index;
       if (target === current) target = null;
+      updateWindow();
       updateNav();
       writeStorage(KEYS.position(tab), currentId() || "");
     }
@@ -2456,7 +2485,7 @@
     // Keep the current card in place when the phone rotates or the window resizes.
     window.addEventListener("resize", () => {
       goTo(current, false);
-      updateAllFades();
+      updateWindow();
     });
 
     prevBtn.addEventListener("click", () => step(-1));
