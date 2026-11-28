@@ -166,3 +166,65 @@ test("cards.json yüklenemezse hata mesajı görünür", async () => {
     assert.equal(await app.evaluate("topbar.hidden"), true);
   });
 });
+
+test("art arda ileri basınca görünen kart hep dolu", () => withApp({}, async (app) => {
+  const blanks = await app.evaluate(`new Promise((resolve) => {
+    let blank = 0, frames = 0;
+    for (let i = 0; i < 8; i++) nextBtn.click();
+    (function sample() {
+      const index = Math.round(track.scrollLeft / track.clientWidth);
+      if (slides[index] && !slides[index].firstChild) blank++;
+      if (++frames < 150) requestAnimationFrame(sample);
+      else resolve(blank);
+    })();
+  })`);
+  assert.equal(blanks, 0);
+  assert.equal(await app.evaluate("current"), 8);
+  assert.equal(await app.evaluate(filled), true);
+}));
+
+test("End ve Home tuşlarıyla varılan kart dolu gelir", () => withApp({}, async (app) => {
+  const press = (key) => app.evaluate(
+    "document.dispatchEvent(new KeyboardEvent('keydown', { key: '" + key + "', bubbles: true }))" + settle
+  );
+  await press("End");
+  assert.equal(await app.evaluate("current === slides.length - 1"), true);
+  assert.equal(await app.evaluate(filled), true);
+  await press("Home");
+  assert.equal(await app.evaluate("current"), 0);
+  assert.equal(await app.evaluate(filled), true);
+}));
+
+const user = { "wortkarten:lang": "tr", "wortkarten:nickname": "tester" };
+
+test("rumuz kayıtlıyken yavaş gelen uzak ilerleme ilk çizimden önce uygulanır", async () => {
+  let id;
+  await withApp({}, async (app) => { id = await app.evaluate("slides[0].dataset.id"); });
+  const remote = { prefs: { lang: "tr" }, progress: { learned: { [id]: true } } };
+  await withApp({ storage: user, firebase: { delay: 700, user: remote } }, async (app) => {
+    assert.equal(await app.evaluate("learned.has(" + JSON.stringify(id) + ")"), true);
+    assert.equal(await app.evaluate("slides.some((s) => s.dataset.id === " + JSON.stringify(id) + ")"), false);
+    assert.equal(await app.evaluate("learnedCount.textContent.trim()"), "1");
+    assert.equal(await app.evaluate(filled), true);
+  });
+});
+
+test("rumuz kayıtlıyken Firebase okunamazsa cihazdaki kopyayla açılır", async () => {
+  await withApp({ storage: user, firebase: { delay: 100, fail: true } }, async (app) => {
+    assert.ok(await app.evaluate("slides.length") > 100);
+    assert.equal(await app.evaluate(filled), true);
+  });
+});
+
+test("rumuz kayıtlıyken cards.json yüklenemezse hata görünür, rumuz sorulmaz", async () => {
+  const options = {
+    storage: user, firebase: { delay: 300, user: { prefs: { lang: "tr" } } },
+    waitFor: "document.body.innerText.includes('cards.json')", blocked: ["*cards.json*"],
+  };
+  await withApp(options, async (app) => {
+    await app.evaluate("new Promise((r) => setTimeout(r, 600))");
+    assert.equal(await app.evaluate("document.body.innerText.includes('cards.json yüklenemedi')"), true);
+    assert.equal(await app.evaluate("document.getElementById('nick-modal').hidden"), true);
+    assert.equal(await app.evaluate("topbar.hidden"), true);
+  });
+});

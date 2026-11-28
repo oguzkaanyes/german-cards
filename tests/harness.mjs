@@ -27,7 +27,30 @@ function firstMatch(stream, regex, what) {
   });
 }
 
-export async function openApp({ storage = { "wortkarten:lang": "tr" }, waitFor = "!topbar.hidden", blocked = [] } = {}) {
+// A stand-in for the Firebase SDK (the real one stays blocked): reading the user takes `delay` ms and
+// yields `user`, or fails when `fail` is set. Writes go nowhere.
+function firebaseStub({ delay = 0, user = null, fail = false }) {
+  return `window.firebase = (() => {
+    const ref = {
+      once: () => new Promise((resolve, reject) => setTimeout(() => {
+        if (${JSON.stringify(fail)}) reject(new Error("offline"));
+        else resolve({ val: () => (${JSON.stringify(user)}) });
+      }, ${Number(delay)})),
+      child: () => ref,
+      set: () => Promise.resolve(),
+      update: () => Promise.resolve(),
+      remove: () => Promise.resolve(),
+    };
+    const db = { ref: () => ref };
+    const sdk = { apps: [], initializeApp() { sdk.apps.push(1); } };
+    sdk.database = Object.assign(() => db, { ServerValue: { TIMESTAMP: 0 } });
+    return sdk;
+  })();`;
+}
+
+export async function openApp({
+  storage = { "wortkarten:lang": "tr" }, waitFor = "!topbar.hidden", blocked = [], firebase = null,
+} = {}) {
   const profile = mkdtempSync(join(tmpdir(), "wortkarten-test-"));
   const server = spawn("python3", ["-u", "-m", "http.server", "0", "--bind", "127.0.0.1"], { cwd: ROOT });
   const chrome = spawn(CHROME, [
@@ -91,6 +114,8 @@ export async function openApp({ storage = { "wortkarten:lang": "tr" }, waitFor =
     await send("Page.addScriptToEvaluateOnNewDocument", {
       source: "for (const [k, v] of Object.entries(" + JSON.stringify(storage) + ")) localStorage.setItem(k, v);",
     });
+
+    if (firebase) await send("Page.addScriptToEvaluateOnNewDocument", { source: firebaseStub(firebase) });
 
     async function evaluate(expression) {
       const result = await send("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true });
