@@ -28212,6 +28212,2034 @@
         "it": "Questa stanza è destinata solo alle riunioni."
       },
       "note": "Partizip II von „vorsehen“; für etwas (Akk.) vorgesehen sein; wie vorgesehen = wie geplant"
+    },
+    {
+      "id": "ausdehnen",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "ausdehnen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "dehnt aus",
+        "praeteritum": "dehnte aus",
+        "perfekt": "hat ausgedehnt"
+      },
+      "meaning": {
+        "de": "Etwas größer, länger oder weiter machen; den Umfang oder die Dauer vergrößern",
+        "tr": "genişletmek, yaymak, uzatmak",
+        "en": "to extend, to expand, to stretch",
+        "uk": "розширювати, поширювати, продовжувати",
+        "ar": "يوسّع، يمدّد",
+        "it": "estendere, ampliare, prolungare"
+      },
+      "synonyms": [
+        "erweitern",
+        "ausweiten",
+        "verlängern"
+      ],
+      "antonyms": [
+        "einschränken",
+        "verkürzen"
+      ],
+      "example": {
+        "de": "Die Firma will ihr Angebot auf ganz Europa ausdehnen.",
+        "tr": "Şirket, hizmetlerini tüm Avrupa'ya yaymak istiyor.",
+        "en": "The company wants to extend its range to the whole of Europe.",
+        "uk": "Фірма хоче поширити свою пропозицію на всю Європу.",
+        "ar": "تريد الشركة توسيع عروضها لتشمل أوروبا كلها.",
+        "it": "L'azienda vuole estendere la propria offerta a tutta l'Europa."
+      },
+      "note": "etwas (Akk.) auf etwas (Akk.) ausdehnen; sich (Akk.) ausdehnen = größer werden; trennbar; die Ausdehnung"
+    },
+    {
+      "id": "erstatten",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "erstatten",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "erstattet",
+        "praeteritum": "erstattete",
+        "perfekt": "hat erstattet"
+      },
+      "meaning": {
+        "de": "Jemandem Geld zurückzahlen, das er für etwas ausgegeben hat",
+        "tr": "geri ödemek, (masrafı) karşılamak, iade etmek",
+        "en": "to reimburse, to refund",
+        "uk": "відшкодовувати, повертати (кошти)",
+        "ar": "يسدّد، يعوّض (النفقات)",
+        "it": "rimborsare"
+      },
+      "synonyms": [
+        "zurückzahlen",
+        "ersetzen",
+        "vergüten"
+      ],
+      "antonyms": [
+        "einbehalten"
+      ],
+      "example": {
+        "de": "Die Firma erstattet mir die Reisekosten.",
+        "tr": "Şirket seyahat masraflarımı geri ödüyor.",
+        "en": "The company reimburses my travel expenses.",
+        "uk": "Фірма відшкодовує мені витрати на відрядження.",
+        "ar": "تعوّضني الشركة عن نفقات السفر.",
+        "it": "L'azienda mi rimborsa le spese di viaggio."
+      },
+      "note": "jemandem (Dat.) etwas (Akk.) erstatten; Anzeige erstatten = eine Straftat melden; Bericht erstatten; untrennbar; die Erstattung"
+    },
+    {
+      "id": "schlau",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "schlau",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Klug und geschickt; fähig, Vorteile schnell zu erkennen",
+        "tr": "kurnaz, akıllı, zeki",
+        "en": "clever, smart, shrewd",
+        "uk": "хитрий, розумний, кмітливий",
+        "ar": "ذكي، فطن، ماكر",
+        "it": "furbo, astuto, sveglio"
+      },
+      "synonyms": [
+        "klug",
+        "clever",
+        "listig"
+      ],
+      "antonyms": [
+        "dumm",
+        "naiv"
+      ],
+      "example": {
+        "de": "Es war schlau von dir, die Tickets so früh zu buchen.",
+        "tr": "Biletleri bu kadar erken ayırtman akıllıcaydı.",
+        "en": "It was clever of you to book the tickets so early.",
+        "uk": "Було розумно з твого боку забронювати квитки так рано.",
+        "ar": "كان من الذكاء أن تحجز التذاكر مبكرًا هكذا.",
+        "it": "È stato furbo da parte tua prenotare i biglietti così presto."
+      },
+      "note": "aus etwas (Dat.) nicht schlau werden = etwas nicht verstehen"
+    },
+    {
+      "id": "einberufen",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "einberufen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "beruft ein",
+        "praeteritum": "berief ein",
+        "perfekt": "hat einberufen"
+      },
+      "meaning": {
+        "de": "Mehrere Personen offiziell zu einer Sitzung oder Versammlung zusammenrufen; jemanden zum Militärdienst rufen",
+        "tr": "toplantıya çağırmak, (toplantı) düzenlemek; askere çağırmak",
+        "en": "to convene, to call (a meeting); to call up, to draft",
+        "uk": "скликати (збори); призивати (до війська)",
+        "ar": "يدعو إلى الانعقاد، يعقد (اجتماعًا)؛ يستدعي للخدمة العسكرية",
+        "it": "convocare; chiamare alle armi"
+      },
+      "synonyms": [
+        "zusammenrufen",
+        "ansetzen"
+      ],
+      "antonyms": [
+        "absagen",
+        "auflösen"
+      ],
+      "example": {
+        "de": "Die Chefin hat für morgen eine Besprechung einberufen.",
+        "tr": "Müdire yarın için bir toplantı düzenledi.",
+        "en": "The boss has called a meeting for tomorrow.",
+        "uk": "Керівниця скликала на завтра нараду.",
+        "ar": "دعت المديرة إلى اجتماع غدًا.",
+        "it": "La responsabile ha convocato una riunione per domani."
+      },
+      "note": "etwas (Akk.) einberufen (eine Sitzung, eine Versammlung); jemanden (Akk.) zu etwas (Dat.) einberufen; trennbar; die Einberufung"
+    },
+    {
+      "id": "arbeitsumfeld",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Arbeitsumfeld",
+      "type": "noun",
+      "article": "das",
+      "plural": "Arbeitsumfelder",
+      "reflexive": false,
+      "meaning": {
+        "de": "Die Umgebung und die Bedingungen, in denen jemand arbeitet (Kollegen, Räume, Atmosphäre)",
+        "tr": "çalışma ortamı",
+        "en": "work environment, working environment",
+        "uk": "робоче середовище",
+        "ar": "بيئة العمل",
+        "it": "ambiente di lavoro"
+      },
+      "synonyms": [
+        "die Arbeitsumgebung",
+        "das Arbeitsklima"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Ein angenehmes Arbeitsumfeld ist mir wichtiger als ein hohes Gehalt.",
+        "tr": "Hoş bir çalışma ortamı benim için yüksek maaştan daha önemli.",
+        "en": "A pleasant work environment is more important to me than a high salary.",
+        "uk": "Приємне робоче середовище для мене важливіше, ніж висока зарплата.",
+        "ar": "بيئة العمل المريحة أهمّ عندي من الراتب المرتفع.",
+        "it": "Un ambiente di lavoro piacevole è per me più importante di uno stipendio alto."
+      },
+      "note": "die Arbeit + das Umfeld"
+    },
+    {
+      "id": "mandant",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Mandant",
+      "type": "noun",
+      "article": "der",
+      "plural": "Mandanten",
+      "reflexive": false,
+      "meaning": {
+        "de": "Kunde eines Rechtsanwalts oder Steuerberaters",
+        "tr": "müvekkil, (avukatın / mali müşavirin) müşterisi",
+        "en": "client (of a lawyer or tax adviser)",
+        "uk": "клієнт (адвоката, податкового консультанта), довіритель",
+        "ar": "موكّل، عميل (لدى محامٍ أو مستشار ضريبي)",
+        "it": "cliente, assistito (di un avvocato o commercialista)"
+      },
+      "synonyms": [
+        "der Klient",
+        "der Auftraggeber"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Anwältin trifft ihren Mandanten heute im Büro.",
+        "tr": "Avukat bugün müvekkiliyle büroda buluşuyor.",
+        "en": "The lawyer is meeting her client at the office today.",
+        "uk": "Адвокатка сьогодні зустрічається зі своїм клієнтом в офісі.",
+        "ar": "تلتقي المحامية بموكّلها اليوم في المكتب.",
+        "it": "L'avvocata incontra oggi il suo cliente in ufficio."
+      },
+      "note": "n-Deklination: den/dem/des Mandanten; weiblich: die Mandantin"
+    },
+    {
+      "id": "inspirieren",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "inspirieren",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "inspiriert",
+        "praeteritum": "inspirierte",
+        "perfekt": "hat inspiriert"
+      },
+      "meaning": {
+        "de": "Jemandem neue Ideen geben und ihn zu etwas anregen",
+        "tr": "ilham vermek, esinlemek",
+        "en": "to inspire",
+        "uk": "надихати",
+        "ar": "يُلهم",
+        "it": "ispirare"
+      },
+      "synonyms": [
+        "anregen",
+        "motivieren",
+        "beflügeln"
+      ],
+      "antonyms": [
+        "entmutigen",
+        "langweilen"
+      ],
+      "example": {
+        "de": "Ihre Reise nach Japan hat sie zu einem neuen Buch inspiriert.",
+        "tr": "Japonya seyahati ona yeni bir kitap için ilham verdi.",
+        "en": "Her trip to Japan inspired her to write a new book.",
+        "uk": "Подорож до Японії надихнула її на нову книжку.",
+        "ar": "ألهمتها رحلتها إلى اليابان تأليف كتاب جديد.",
+        "it": "Il viaggio in Giappone l'ha ispirata a scrivere un nuovo libro."
+      },
+      "note": "jemanden (Akk.) zu etwas (Dat.) inspirieren; sich (Akk.) von etwas (Dat.) inspirieren lassen; die Inspiration"
+    },
+    {
+      "id": "begeisterung",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Begeisterung",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Große Freude und starkes Interesse an etwas",
+        "tr": "coşku, heyecan, şevk",
+        "en": "enthusiasm, excitement",
+        "uk": "захоплення, ентузіазм",
+        "ar": "حماس، حماسة",
+        "it": "entusiasmo"
+      },
+      "synonyms": [
+        "der Enthusiasmus",
+        "die Leidenschaft"
+      ],
+      "antonyms": [
+        "die Gleichgültigkeit",
+        "die Langeweile"
+      ],
+      "example": {
+        "de": "Das Team hat mit großer Begeisterung an dem Projekt gearbeitet.",
+        "tr": "Ekip projede büyük bir coşkuyla çalıştı.",
+        "en": "The team worked on the project with great enthusiasm.",
+        "uk": "Команда працювала над проєктом із великим захопленням.",
+        "ar": "عمل الفريق على المشروع بحماس كبير.",
+        "it": "Il team ha lavorato al progetto con grande entusiasmo."
+      },
+      "note": "Begeisterung für etwas (Akk.); mit Begeisterung; Verb: begeistern"
+    },
+    {
+      "id": "ausdauer",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Ausdauer",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Die Fähigkeit, etwas lange und ohne Aufgeben zu tun, auch wenn es anstrengend ist",
+        "tr": "dayanıklılık, sebat, azim",
+        "en": "stamina, endurance, perseverance",
+        "uk": "витривалість, наполегливість",
+        "ar": "قدرة على التحمّل، مثابرة",
+        "it": "resistenza, perseveranza"
+      },
+      "synonyms": [
+        "das Durchhaltevermögen",
+        "die Beharrlichkeit",
+        "die Kondition"
+      ],
+      "antonyms": [
+        "die Ungeduld"
+      ],
+      "example": {
+        "de": "Wer eine Sprache lernen will, braucht viel Ausdauer.",
+        "tr": "Dil öğrenmek isteyenin çok sebata ihtiyacı vardır.",
+        "en": "Anyone who wants to learn a language needs a lot of perseverance.",
+        "uk": "Хто хоче вивчити мову, тому потрібно багато наполегливості.",
+        "ar": "من يريد تعلّم لغة يحتاج إلى كثير من المثابرة.",
+        "it": "Chi vuole imparare una lingua ha bisogno di molta perseveranza."
+      },
+      "note": "Adjektiv: ausdauernd"
+    },
+    {
+      "id": "inspiration",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Inspiration",
+      "type": "noun",
+      "article": "die",
+      "plural": "Inspirationen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine plötzliche Idee oder Anregung, die zu etwas Kreativem führt",
+        "tr": "ilham, esin",
+        "en": "inspiration",
+        "uk": "натхнення",
+        "ar": "إلهام",
+        "it": "ispirazione"
+      },
+      "synonyms": [
+        "die Anregung",
+        "die Eingebung",
+        "der Einfall"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Natur ist für viele Künstler eine Quelle der Inspiration.",
+        "tr": "Doğa birçok sanatçı için bir ilham kaynağıdır.",
+        "en": "Nature is a source of inspiration for many artists.",
+        "uk": "Природа є джерелом натхнення для багатьох митців.",
+        "ar": "الطبيعة مصدر إلهام لكثير من الفنانين.",
+        "it": "La natura è una fonte di ispirazione per molti artisti."
+      },
+      "note": "Verb: inspirieren"
+    },
+    {
+      "id": "wertschaetzend",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "wertschätzend",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "So, dass man Respekt und Anerkennung für jemanden zeigt",
+        "tr": "takdir edici, değer veren, saygılı",
+        "en": "appreciative, respectful",
+        "uk": "шанобливий, сповнений поваги",
+        "ar": "مُقدِّر، محترِم",
+        "it": "rispettoso, che esprime stima"
+      },
+      "synonyms": [
+        "respektvoll",
+        "anerkennend",
+        "achtungsvoll"
+      ],
+      "antonyms": [
+        "abwertend",
+        "respektlos"
+      ],
+      "example": {
+        "de": "Ein wertschätzender Umgang im Team motiviert alle Mitarbeiter.",
+        "tr": "Ekipte birbirine değer veren bir iletişim tüm çalışanları motive eder.",
+        "en": "Treating one another with appreciation in the team motivates all employees.",
+        "uk": "Шанобливе ставлення в команді мотивує всіх працівників.",
+        "ar": "التعامل القائم على التقدير داخل الفريق يحفّز جميع الموظفين.",
+        "it": "Un rapporto rispettoso all'interno del team motiva tutti i collaboratori."
+      },
+      "note": "Partizip I von „wertschätzen“; die Wertschätzung"
+    },
+    {
+      "id": "segeln",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "segeln",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "segelt",
+        "praeteritum": "segelte",
+        "perfekt": "ist gesegelt"
+      },
+      "meaning": {
+        "de": "Mit einem Boot fahren, das vom Wind bewegt wird",
+        "tr": "yelken açmak, yelkenliyle gitmek",
+        "en": "to sail",
+        "uk": "ходити під вітрилами, плавати на вітрильнику",
+        "ar": "يُبحر (بقارب شراعي)",
+        "it": "andare in barca a vela, veleggiare"
+      },
+      "synonyms": [],
+      "antonyms": [],
+      "example": {
+        "de": "Im Sommer sind wir über den Bodensee gesegelt.",
+        "tr": "Yazın Konstanz Gölü'nde yelkenliyle dolaştık.",
+        "en": "In summer we sailed across Lake Constance.",
+        "uk": "Улітку ми ходили під вітрилами Боденським озером.",
+        "ar": "في الصيف أبحرنا بالقارب الشراعي عبر بحيرة كونستانس.",
+        "it": "In estate abbiamo attraversato il lago di Costanza in barca a vela."
+      },
+      "note": "intransitiv (ohne Objekt); Perfekt mit „sein“ (Fortbewegung), seltener mit „haben“; das Segel, das Segelboot"
+    },
+    {
+      "id": "zone",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Zone",
+      "type": "noun",
+      "article": "die",
+      "plural": "Zonen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein begrenztes Gebiet mit bestimmten Eigenschaften oder Regeln",
+        "tr": "bölge, alan, kuşak",
+        "en": "zone, area",
+        "uk": "зона",
+        "ar": "منطقة",
+        "it": "zona"
+      },
+      "synonyms": [
+        "das Gebiet",
+        "der Bereich"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "In dieser Zone darf man nur 30 km/h fahren.",
+        "tr": "Bu bölgede yalnızca saatte 30 km hızla gidilebilir.",
+        "en": "In this zone you may only drive at 30 km/h.",
+        "uk": "У цій зоні можна їхати лише 30 км/год.",
+        "ar": "في هذه المنطقة لا يُسمح بالقيادة إلا بسرعة 30 كم/س.",
+        "it": "In questa zona si può andare solo a 30 km/h."
+      },
+      "note": null
+    },
+    {
+      "id": "gestaltung",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Gestaltung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Gestaltungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Die Art, wie etwas geformt, eingerichtet oder organisiert wird",
+        "tr": "tasarım, biçimlendirme, düzenleme",
+        "en": "design, arrangement, shaping",
+        "uk": "оформлення, дизайн, організація",
+        "ar": "تصميم، تشكيل، تنظيم",
+        "it": "progettazione, configurazione, organizzazione"
+      },
+      "synonyms": [
+        "das Design",
+        "die Formgebung",
+        "die Ausgestaltung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Gestaltung der neuen Webseite gefällt den Kunden sehr.",
+        "tr": "Yeni web sitesinin tasarımı müşterilerin çok hoşuna gidiyor.",
+        "en": "Customers really like the design of the new website.",
+        "uk": "Оформлення нового вебсайту дуже подобається клієнтам.",
+        "ar": "تصميم الموقع الإلكتروني الجديد يعجب العملاء كثيرًا.",
+        "it": "La grafica del nuovo sito web piace molto ai clienti."
+      },
+      "note": "Verb: gestalten"
+    },
+    {
+      "id": "fuehrungskraft",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Führungskraft",
+      "type": "noun",
+      "article": "die",
+      "plural": "Führungskräfte",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Person, die in einer Firma Mitarbeiter leitet und Verantwortung trägt",
+        "tr": "yönetici, lider",
+        "en": "manager, executive",
+        "uk": "керівник, керівна особа",
+        "ar": "مدير، كادر قيادي",
+        "it": "dirigente, manager"
+      },
+      "synonyms": [
+        "der Manager",
+        "der Vorgesetzte",
+        "die Leitungskraft"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Unsere Führungskräfte nehmen regelmäßig an Schulungen teil.",
+        "tr": "Yöneticilerimiz düzenli olarak eğitimlere katılıyor.",
+        "en": "Our managers regularly take part in training courses.",
+        "uk": "Наші керівники регулярно беруть участь у навчаннях.",
+        "ar": "يشارك مديرونا بانتظام في دورات تدريبية.",
+        "it": "I nostri dirigenti partecipano regolarmente a corsi di formazione."
+      },
+      "note": "für Männer und Frauen: die Führungskraft; die Führung + die Kraft"
+    },
+    {
+      "id": "vorfinden",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "vorfinden",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "findet vor",
+        "praeteritum": "fand vor",
+        "perfekt": "hat vorgefunden"
+      },
+      "meaning": {
+        "de": "Etwas oder jemanden an einem Ort in einem bestimmten Zustand antreffen",
+        "tr": "(bir yerde belirli bir durumda) bulmak, karşılaşmak",
+        "en": "to find, to come upon",
+        "uk": "заставати, знаходити (на місці)",
+        "ar": "يجد (في مكان ما على حالة معيّنة)، يصادف",
+        "it": "trovare (sul posto)"
+      },
+      "synonyms": [
+        "antreffen",
+        "entdecken"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Als wir ankamen, fanden wir das Büro in großer Unordnung vor.",
+        "tr": "Vardığımızda büroyu büyük bir dağınıklık içinde bulduk.",
+        "en": "When we arrived, we found the office in a great mess.",
+        "uk": "Коли ми приїхали, то застали офіс у великому безладі.",
+        "ar": "عندما وصلنا وجدنا المكتب في فوضى كبيرة.",
+        "it": "Quando siamo arrivati, abbiamo trovato l'ufficio in grande disordine."
+      },
+      "note": "etwas (Akk.) / jemanden (Akk.) vorfinden; trennbar"
+    },
+    {
+      "id": "pausenverpflegung",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Pausenverpflegung",
+      "type": "noun",
+      "article": "die",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Essen und Getränke, die man in der Pause bekommt oder mitbringt",
+        "tr": "mola ikramı, ara öğün",
+        "en": "break refreshments, snacks for the break",
+        "uk": "харчування на перерві, перекус",
+        "ar": "وجبة الاستراحة، مأكولات ومشروبات الاستراحة",
+        "it": "ristoro per la pausa, spuntino"
+      },
+      "synonyms": [
+        "der Pausensnack",
+        "der Imbiss"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Für die Pausenverpflegung der Seminarteilnehmer sorgt das Hotel.",
+        "tr": "Seminer katılımcılarının mola ikramını otel sağlıyor.",
+        "en": "The hotel provides the break refreshments for the seminar participants.",
+        "uk": "Про харчування учасників семінару на перервах дбає готель.",
+        "ar": "يتكفّل الفندق بمأكولات الاستراحة للمشاركين في الندوة.",
+        "it": "L'hotel provvede al ristoro durante le pause per i partecipanti al seminario."
+      },
+      "note": "die Pause + die Verpflegung"
+    },
+    {
+      "id": "forumsbeitrag",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Forumsbeitrag",
+      "type": "noun",
+      "article": "der",
+      "plural": "Forumsbeiträge",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Text, den jemand in einem Internetforum schreibt",
+        "tr": "forum gönderisi, forum yazısı",
+        "en": "forum post",
+        "uk": "допис на форумі",
+        "ar": "مشاركة في منتدى",
+        "it": "post in un forum, intervento nel forum"
+      },
+      "synonyms": [
+        "der Post",
+        "der Forumseintrag"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Schreiben Sie einen Forumsbeitrag zum Thema Homeoffice.",
+        "tr": "Evden çalışma konusunda bir forum yazısı yazın.",
+        "en": "Write a forum post on the topic of working from home.",
+        "uk": "Напишіть допис на форумі на тему дистанційної роботи.",
+        "ar": "اكتب مشاركة في المنتدى حول موضوع العمل من المنزل.",
+        "it": "Scriva un post per il forum sul tema del lavoro da casa."
+      },
+      "note": "das Forum + der Beitrag"
+    },
+    {
+      "id": "kreieren",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "kreieren",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "kreiert",
+        "praeteritum": "kreierte",
+        "perfekt": "hat kreiert"
+      },
+      "meaning": {
+        "de": "Etwas Neues und Originelles schaffen, z. B. ein Gericht, eine Mode oder ein Design",
+        "tr": "yaratmak, tasarlamak",
+        "en": "to create",
+        "uk": "створювати",
+        "ar": "يبتكر، يُبدع",
+        "it": "creare"
+      },
+      "synonyms": [
+        "erschaffen",
+        "entwerfen",
+        "gestalten"
+      ],
+      "antonyms": [
+        "kopieren",
+        "nachahmen"
+      ],
+      "example": {
+        "de": "Der Koch hat ein neues Menü für den Sommer kreiert.",
+        "tr": "Aşçı yaz için yeni bir menü yarattı.",
+        "en": "The chef has created a new menu for the summer.",
+        "uk": "Кухар створив нове меню на літо.",
+        "ar": "ابتكر الطاهي قائمة طعام جديدة للصيف.",
+        "it": "Lo chef ha creato un nuovo menù per l'estate."
+      },
+      "note": "etwas (Akk.) kreieren"
+    },
+    {
+      "id": "gestalten",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "gestalten",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "gestaltet",
+        "praeteritum": "gestaltete",
+        "perfekt": "hat gestaltet"
+      },
+      "meaning": {
+        "de": "Einer Sache eine bestimmte Form oder ein bestimmtes Aussehen geben; etwas planen und organisieren",
+        "tr": "tasarlamak, biçimlendirmek, düzenlemek",
+        "en": "to design, to shape, to arrange",
+        "uk": "оформлювати, формувати, організовувати",
+        "ar": "يصمّم، يشكّل، ينظّم",
+        "it": "dare forma a, allestire, organizzare"
+      },
+      "synonyms": [
+        "formen",
+        "entwerfen",
+        "einrichten"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Wir möchten unseren Pausenraum gemütlicher gestalten.",
+        "tr": "Dinlenme odamızı daha rahat bir hâle getirmek istiyoruz.",
+        "en": "We would like to make our break room cosier.",
+        "uk": "Ми хочемо облаштувати нашу кімнату відпочинку затишніше.",
+        "ar": "نودّ أن نجعل غرفة الاستراحة لدينا أكثر راحة.",
+        "it": "Vorremmo rendere più accogliente la nostra sala relax."
+      },
+      "note": "etwas (Akk.) gestalten; sich (Akk.) schwierig gestalten = schwierig werden; die Gestaltung"
+    },
+    {
+      "id": "in-kauf-nehmen",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "in Kauf nehmen",
+      "type": "phrase",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Etwas Negatives akzeptieren, weil man dafür einen Vorteil bekommt",
+        "tr": "göze almak, katlanmak, razı olmak",
+        "en": "to accept, to put up with (as a price to pay)",
+        "uk": "миритися з чимось, свідомо йти на щось",
+        "ar": "يتقبّل (أمرًا سلبيًا) مقابل فائدة، يتحمّل",
+        "it": "mettere in conto, accettare (un inconveniente)"
+      },
+      "synonyms": [
+        "akzeptieren",
+        "hinnehmen"
+      ],
+      "antonyms": [
+        "ablehnen"
+      ],
+      "example": {
+        "de": "Für die bessere Stelle nimmt er einen längeren Arbeitsweg in Kauf.",
+        "tr": "Daha iyi iş için daha uzun bir işe gidiş yolunu göze alıyor.",
+        "en": "For the better job he accepts a longer commute.",
+        "uk": "Заради кращої посади він мириться з довшою дорогою на роботу.",
+        "ar": "من أجل الوظيفة الأفضل يتقبّل طريقًا أطول إلى العمل.",
+        "it": "Per il posto migliore mette in conto un tragitto più lungo per andare al lavoro."
+      },
+      "note": "etwas (Akk.) in Kauf nehmen"
+    },
+    {
+      "id": "promovieren",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "promovieren",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "promoviert",
+        "praeteritum": "promovierte",
+        "perfekt": "hat promoviert"
+      },
+      "meaning": {
+        "de": "Den Doktortitel an einer Universität erwerben; eine Doktorarbeit schreiben",
+        "tr": "doktora yapmak",
+        "en": "to do a doctorate, to earn a PhD",
+        "uk": "здобувати докторський ступінь, захищати дисертацію",
+        "ar": "يحضّر الدكتوراه، يحصل على درجة الدكتوراه",
+        "it": "conseguire il dottorato"
+      },
+      "synonyms": [
+        "den Doktor machen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Sie hat in Heidelberg in Chemie promoviert.",
+        "tr": "Heidelberg'de kimya alanında doktora yaptı.",
+        "en": "She did her doctorate in chemistry in Heidelberg.",
+        "uk": "Вона здобула докторський ступінь з хімії в Гайдельберзі.",
+        "ar": "حصلت على الدكتوراه في الكيمياء في هايدلبرغ.",
+        "it": "Ha conseguito il dottorato in chimica a Heidelberg."
+      },
+      "note": "intransitiv (ohne Objekt): in einem Fach (Dat.) / über ein Thema (Akk.) promovieren; die Promotion; Achtung: engl. „to promote“ = befördern"
+    },
+    {
+      "id": "nachgeben",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "nachgeben",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "gibt nach",
+        "praeteritum": "gab nach",
+        "perfekt": "hat nachgegeben"
+      },
+      "meaning": {
+        "de": "Seinen Widerstand aufgeben und tun, was ein anderer will; unter Druck nicht fest bleiben",
+        "tr": "boyun eğmek, pes etmek, taviz vermek; (baskı altında) esnemek",
+        "en": "to give in, to yield; to give way",
+        "uk": "поступатися, піддаватися",
+        "ar": "يتنازل، يرضخ، يلين",
+        "it": "cedere"
+      },
+      "synonyms": [
+        "einlenken",
+        "zurückweichen",
+        "sich fügen"
+      ],
+      "antonyms": [
+        "widerstehen",
+        "sich durchsetzen"
+      ],
+      "example": {
+        "de": "Nach langer Diskussion hat der Chef den Forderungen der Mitarbeiter nachgegeben.",
+        "tr": "Uzun bir tartışmanın ardından müdür çalışanların taleplerine boyun eğdi.",
+        "en": "After a long discussion the boss gave in to the employees' demands.",
+        "uk": "Після довгої дискусії керівник поступився вимогам працівників.",
+        "ar": "بعد نقاش طويل رضخ المدير لمطالب الموظفين.",
+        "it": "Dopo una lunga discussione il capo ha ceduto alle richieste dei dipendenti."
+      },
+      "note": "jemandem (Dat.) / einer Sache (Dat.) nachgeben; trennbar"
+    },
+    {
+      "id": "erschrecken",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "erschrecken",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "erschrickt",
+        "praeteritum": "erschrak",
+        "perfekt": "ist erschrocken"
+      },
+      "meaning": {
+        "de": "Plötzlich Angst bekommen; auch: jemandem plötzlich Angst machen",
+        "tr": "korkmak, irkilmek; korkutmak",
+        "en": "to get a fright, to be startled; to frighten, to scare",
+        "uk": "лякатися; лякати",
+        "ar": "يفزع، يرتعب؛ يُفزع، يُخيف",
+        "it": "spaventarsi; spaventare"
+      },
+      "synonyms": [
+        "zusammenzucken",
+        "ängstigen"
+      ],
+      "antonyms": [
+        "beruhigen"
+      ],
+      "example": {
+        "de": "Ich bin sehr erschrocken, als plötzlich das Licht ausging.",
+        "tr": "Işık birdenbire sönünce çok korktum.",
+        "en": "I got a real fright when the light suddenly went out.",
+        "uk": "Я дуже злякався, коли раптом згасло світло.",
+        "ar": "فزعت كثيرًا عندما انطفأ الضوء فجأة.",
+        "it": "Mi sono spaventato molto quando all'improvviso si è spenta la luce."
+      },
+      "note": "vor jemandem / etwas (Dat.) erschrecken (intransitiv, unregelmäßig: erschrickt · erschrak · ist erschrocken); jemanden (Akk.) erschrecken (transitiv, regelmäßig: erschreckt · erschreckte · hat erschreckt); untrennbar"
+    },
+    {
+      "id": "unterbreiten",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "unterbreiten",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "unterbreitet",
+        "praeteritum": "unterbreitete",
+        "perfekt": "hat unterbreitet"
+      },
+      "meaning": {
+        "de": "Jemandem etwas offiziell vorlegen, damit er darüber entscheidet",
+        "tr": "sunmak, arz etmek (teklif, öneri)",
+        "en": "to submit, to present (a proposal, an offer)",
+        "uk": "подавати, пропонувати (на розгляд)",
+        "ar": "يعرض، يقدّم (اقتراحًا، عرضًا)",
+        "it": "sottoporre, presentare (una proposta)"
+      },
+      "synonyms": [
+        "vorlegen",
+        "vorschlagen",
+        "präsentieren"
+      ],
+      "antonyms": [
+        "zurückziehen"
+      ],
+      "example": {
+        "de": "Der Lieferant hat uns ein interessantes Angebot unterbreitet.",
+        "tr": "Tedarikçi bize ilginç bir teklif sundu.",
+        "en": "The supplier has submitted an interesting offer to us.",
+        "uk": "Постачальник подав нам цікаву пропозицію.",
+        "ar": "قدّم لنا المورّد عرضًا مثيرًا للاهتمام.",
+        "it": "Il fornitore ci ha sottoposto un'offerta interessante."
+      },
+      "note": "jemandem (Dat.) etwas (Akk.) unterbreiten (ein Angebot, einen Vorschlag); untrennbar"
+    },
+    {
+      "id": "geschehen",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "geschehen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "geschieht",
+        "praeteritum": "geschah",
+        "perfekt": "ist geschehen"
+      },
+      "meaning": {
+        "de": "Sich ereignen; als Ereignis eintreten",
+        "tr": "olmak, meydana gelmek, vuku bulmak",
+        "en": "to happen, to occur",
+        "uk": "траплятися, відбуватися, ставатися",
+        "ar": "يحدث، يقع",
+        "it": "accadere, succedere, avvenire"
+      },
+      "synonyms": [
+        "passieren",
+        "sich ereignen",
+        "vorkommen"
+      ],
+      "antonyms": [
+        "ausbleiben"
+      ],
+      "example": {
+        "de": "Der Unfall ist gestern Abend auf der Autobahn geschehen.",
+        "tr": "Kaza dün akşam otoyolda meydana geldi.",
+        "en": "The accident happened on the motorway yesterday evening.",
+        "uk": "Аварія сталася вчора ввечері на автобані.",
+        "ar": "وقع الحادث مساء أمس على الطريق السريع.",
+        "it": "L'incidente è accaduto ieri sera in autostrada."
+      },
+      "note": "intransitiv (ohne Objekt); jemandem (Dat.) geschieht etwas; nur 3. Person; „Gern geschehen!“ = Antwort auf „Danke“; das Geschehen"
+    },
+    {
+      "id": "gelingen",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "gelingen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "gelingt",
+        "praeteritum": "gelang",
+        "perfekt": "ist gelungen"
+      },
+      "meaning": {
+        "de": "Mit Erfolg zustande kommen; so werden, wie man es wollte",
+        "tr": "başarılmak, başarıyla sonuçlanmak; (birinin bir şeyi) başarması",
+        "en": "to succeed, to work out, to turn out well",
+        "uk": "вдаватися",
+        "ar": "ينجح، يتمّ بنجاح",
+        "it": "riuscire"
+      },
+      "synonyms": [
+        "glücken",
+        "klappen",
+        "gut gehen"
+      ],
+      "antonyms": [
+        "misslingen",
+        "scheitern"
+      ],
+      "example": {
+        "de": "Es ist mir gelungen, den Kunden zu überzeugen.",
+        "tr": "Müşteriyi ikna etmeyi başardım.",
+        "en": "I succeeded in convincing the customer.",
+        "uk": "Мені вдалося переконати клієнта.",
+        "ar": "نجحتُ في إقناع العميل.",
+        "it": "Sono riuscito a convincere il cliente."
+      },
+      "note": "jemandem (Dat.) gelingen; es gelingt jemandem (Dat.), etwas zu tun; nur 3. Person; Adjektiv: gelungen"
+    },
+    {
+      "id": "misslungen",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "misslungen",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Nicht gut geworden; ohne den gewünschten Erfolg",
+        "tr": "başarısız, kötü sonuçlanmış",
+        "en": "failed, unsuccessful",
+        "uk": "невдалий",
+        "ar": "فاشل، غير ناجح",
+        "it": "fallito, mal riuscito"
+      },
+      "synonyms": [
+        "gescheitert",
+        "missglückt",
+        "missraten"
+      ],
+      "antonyms": [
+        "gelungen",
+        "erfolgreich"
+      ],
+      "example": {
+        "de": "Nach dem misslungenen Versuch haben wir einen neuen Plan gemacht.",
+        "tr": "Başarısız denemeden sonra yeni bir plan yaptık.",
+        "en": "After the failed attempt we made a new plan.",
+        "uk": "Після невдалої спроби ми склали новий план.",
+        "ar": "بعد المحاولة الفاشلة وضعنا خطة جديدة.",
+        "it": "Dopo il tentativo fallito abbiamo fatto un nuovo piano."
+      },
+      "note": "Partizip II von „misslingen“ (misslingt · misslang · ist misslungen); etwas misslingt jemandem (Dat.)"
+    },
+    {
+      "id": "entdecken",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "entdecken",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "entdeckt",
+        "praeteritum": "entdeckte",
+        "perfekt": "hat entdeckt"
+      },
+      "meaning": {
+        "de": "Etwas finden oder bemerken, das vorher unbekannt oder verborgen war",
+        "tr": "keşfetmek, fark etmek",
+        "en": "to discover, to spot",
+        "uk": "відкривати, виявляти",
+        "ar": "يكتشف",
+        "it": "scoprire"
+      },
+      "synonyms": [
+        "finden",
+        "herausfinden",
+        "bemerken"
+      ],
+      "antonyms": [
+        "übersehen",
+        "verbergen"
+      ],
+      "example": {
+        "de": "Bei der Kontrolle hat sie einen Fehler in der Rechnung entdeckt.",
+        "tr": "Kontrol sırasında faturada bir hata fark etti.",
+        "en": "During the check she discovered a mistake in the invoice.",
+        "uk": "Під час перевірки вона виявила помилку в рахунку.",
+        "ar": "اكتشفت أثناء المراجعة خطأً في الفاتورة.",
+        "it": "Durante il controllo ha scoperto un errore nella fattura."
+      },
+      "note": "etwas (Akk.) / jemanden (Akk.) entdecken; untrennbar; die Entdeckung"
+    },
+    {
+      "id": "betrachten",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "betrachten",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "betrachtet",
+        "praeteritum": "betrachtete",
+        "perfekt": "hat betrachtet"
+      },
+      "meaning": {
+        "de": "Etwas längere Zeit genau ansehen; etwas in einer bestimmten Weise beurteilen",
+        "tr": "seyretmek, dikkatle bakmak; (… olarak) görmek, değerlendirmek",
+        "en": "to look at, to observe; to regard, to consider",
+        "uk": "розглядати, споглядати; вважати",
+        "ar": "يتأمّل، ينظر إلى؛ يعتبر",
+        "it": "osservare, contemplare; considerare"
+      },
+      "synonyms": [
+        "ansehen",
+        "anschauen",
+        "beurteilen"
+      ],
+      "antonyms": [
+        "übersehen",
+        "ignorieren"
+      ],
+      "example": {
+        "de": "Wir müssen das Problem aus verschiedenen Perspektiven betrachten.",
+        "tr": "Soruna farklı açılardan bakmalıyız.",
+        "en": "We have to look at the problem from different perspectives.",
+        "uk": "Ми мусимо розглянути проблему з різних перспектив.",
+        "ar": "علينا أن ننظر إلى المشكلة من زوايا مختلفة.",
+        "it": "Dobbiamo considerare il problema da diverse prospettive."
+      },
+      "note": "etwas (Akk.) / jemanden (Akk.) betrachten; jemanden / etwas (Akk.) als etwas (Akk.) betrachten; untrennbar"
+    },
+    {
+      "id": "kennzahl",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Kennzahl",
+      "type": "noun",
+      "article": "die",
+      "plural": "Kennzahlen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Zahl, die wichtige Informationen über die Leistung oder Lage eines Unternehmens zeigt",
+        "tr": "gösterge, performans göstergesi, anahtar rakam",
+        "en": "key figure, indicator, KPI",
+        "uk": "показник, ключовий показник",
+        "ar": "مؤشّر، رقم مرجعي",
+        "it": "indicatore, indice"
+      },
+      "synonyms": [
+        "der Indikator",
+        "die Kennziffer",
+        "der Richtwert"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Der Umsatz ist eine wichtige Kennzahl für den Erfolg der Firma.",
+        "tr": "Ciro, şirketin başarısı için önemli bir göstergedir.",
+        "en": "Turnover is an important key figure for the company's success.",
+        "uk": "Обіг є важливим показником успіху фірми.",
+        "ar": "حجم المبيعات مؤشّر مهمّ على نجاح الشركة.",
+        "it": "Il fatturato è un indicatore importante del successo dell'azienda."
+      },
+      "note": null
+    },
+    {
+      "id": "tatsaechlich",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "tatsächlich",
+      "type": "adverb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Wirklich; so, wie es in der Realität ist",
+        "tr": "gerçekten, sahiden; gerçek, fiilî",
+        "en": "actually, really, indeed; actual",
+        "uk": "справді, насправді; фактичний",
+        "ar": "فعلًا، حقًّا؛ فعلي",
+        "it": "effettivamente, davvero; effettivo"
+      },
+      "synonyms": [
+        "wirklich",
+        "in der Tat",
+        "real"
+      ],
+      "antonyms": [
+        "angeblich",
+        "scheinbar"
+      ],
+      "example": {
+        "de": "Er hat die Prüfung tatsächlich beim ersten Versuch bestanden.",
+        "tr": "Sınavı gerçekten ilk denemede geçti.",
+        "en": "He actually passed the exam at the first attempt.",
+        "uk": "Він справді склав іспит з першої спроби.",
+        "ar": "لقد نجح فعلًا في الامتحان من المحاولة الأولى.",
+        "it": "Ha davvero superato l'esame al primo tentativo."
+      },
+      "note": "auch als Adjektiv: die tatsächlichen Kosten; die Tatsache"
+    },
+    {
+      "id": "einklang",
+      "source": "notes",
+      "date": "2026-12-02",
+      "word": "Einklang",
+      "type": "noun",
+      "article": "der",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Zustand, in dem Dinge gut zusammenpassen und sich nicht widersprechen",
+        "tr": "uyum, ahenk",
+        "en": "harmony, accord",
+        "uk": "гармонія, злагода, відповідність",
+        "ar": "انسجام، توافق",
+        "it": "armonia, accordo, sintonia"
+      },
+      "synonyms": [
+        "die Harmonie",
+        "die Übereinstimmung"
+      ],
+      "antonyms": [
+        "der Widerspruch",
+        "der Konflikt"
+      ],
+      "example": {
+        "de": "Viele Eltern versuchen, Beruf und Familie in Einklang zu bringen.",
+        "tr": "Birçok ebeveyn iş ile aileyi uyumlu hâle getirmeye çalışıyor.",
+        "en": "Many parents try to reconcile work and family.",
+        "uk": "Багато батьків намагаються узгодити роботу та сім'ю.",
+        "ar": "يحاول كثير من الآباء والأمهات التوفيق بين العمل والأسرة.",
+        "it": "Molti genitori cercano di conciliare lavoro e famiglia."
+      },
+      "note": "etwas (Akk.) mit etwas (Dat.) in Einklang bringen; im Einklang mit etwas (Dat.) stehen"
+    },
+    {
+      "id": "gaengig",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "gängig",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Allgemein üblich und weit verbreitet",
+        "tr": "yaygın, alışılmış, geçerli",
+        "en": "common, customary, standard",
+        "uk": "поширений, звичний, загальноприйнятий",
+        "ar": "شائع، متداول، معتاد",
+        "it": "comune, corrente, usuale"
+      },
+      "synonyms": [
+        "üblich",
+        "gebräuchlich",
+        "verbreitet"
+      ],
+      "antonyms": [
+        "unüblich",
+        "selten"
+      ],
+      "example": {
+        "de": "Das ist eine gängige Methode, um Daten zu sichern.",
+        "tr": "Bu, verileri yedeklemek için yaygın bir yöntemdir.",
+        "en": "This is a common method of backing up data.",
+        "uk": "Це поширений метод резервного копіювання даних.",
+        "ar": "هذه طريقة شائعة لحفظ البيانات احتياطيًا.",
+        "it": "Questo è un metodo comune per salvare i dati."
+      },
+      "note": null
+    },
+    {
+      "id": "gewiss",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "gewiss",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Sicher und ohne Zweifel; auch: nicht genau genannt, aber bestimmt",
+        "tr": "kesin, emin; belirli, belli bir",
+        "en": "certain, sure; a certain",
+        "uk": "певний, безсумнівний; деякий",
+        "ar": "أكيد، مؤكَّد؛ معيَّن",
+        "it": "certo, sicuro; un certo"
+      },
+      "synonyms": [
+        "sicher",
+        "bestimmt"
+      ],
+      "antonyms": [
+        "ungewiss",
+        "unsicher"
+      ],
+      "example": {
+        "de": "Für diese Aufgabe braucht man eine gewisse Erfahrung.",
+        "tr": "Bu görev için belli bir deneyim gerekir.",
+        "en": "You need a certain amount of experience for this task.",
+        "uk": "Для цього завдання потрібен певний досвід.",
+        "ar": "يحتاج المرء إلى خبرة معيّنة لهذه المهمة.",
+        "it": "Per questo compito ci vuole una certa esperienza."
+      },
+      "note": "sich (Dat.) einer Sache (Gen.) gewiss sein; als Adverb: gewiss = sicherlich"
+    },
+    {
+      "id": "uebergabe",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Übergabe",
+      "type": "noun",
+      "article": "die",
+      "plural": "Übergaben",
+      "reflexive": false,
+      "meaning": {
+        "de": "Der Moment, in dem man jemandem etwas offiziell gibt, z. B. Aufgaben, Schlüssel oder eine Wohnung",
+        "tr": "devir, teslim, devir teslim",
+        "en": "handover, handing over",
+        "uk": "передача",
+        "ar": "تسليم",
+        "it": "consegna, passaggio di consegne"
+      },
+      "synonyms": [
+        "die Aushändigung",
+        "die Weitergabe"
+      ],
+      "antonyms": [
+        "die Übernahme"
+      ],
+      "example": {
+        "de": "Vor meinem Urlaub mache ich eine Übergabe mit meiner Kollegin.",
+        "tr": "İzne çıkmadan önce iş arkadaşımla devir teslim yapıyorum.",
+        "en": "Before my holiday I do a handover with my colleague.",
+        "uk": "Перед відпусткою я передаю справи своїй колезі.",
+        "ar": "قبل إجازتي أُجري تسليمًا للمهام مع زميلتي.",
+        "it": "Prima delle ferie faccio il passaggio di consegne con la mia collega."
+      },
+      "note": "die Übergabe an jemanden (Akk.); Verb: übergeben"
+    },
+    {
+      "id": "blass",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "blass",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Mit wenig Farbe im Gesicht; hell und nicht kräftig in der Farbe",
+        "tr": "solgun, soluk",
+        "en": "pale",
+        "uk": "блідий",
+        "ar": "شاحب، باهت",
+        "it": "pallido"
+      },
+      "synonyms": [
+        "bleich",
+        "fahl",
+        "farblos"
+      ],
+      "antonyms": [
+        "rosig",
+        "kräftig"
+      ],
+      "example": {
+        "de": "Du siehst heute sehr blass aus – bist du krank?",
+        "tr": "Bugün çok solgun görünüyorsun, hasta mısın?",
+        "en": "You look very pale today – are you ill?",
+        "uk": "Ти сьогодні дуже блідий – ти хворий?",
+        "ar": "تبدو شاحبًا جدًا اليوم، هل أنت مريض؟",
+        "it": "Oggi sei molto pallido: sei malato?"
+      },
+      "note": "blass – blasser – am blassesten; blass vor Schreck (Dat.)"
+    },
+    {
+      "id": "grafik",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Grafik",
+      "type": "noun",
+      "article": "die",
+      "plural": "Grafiken",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Zeichnung oder ein Diagramm, das Zahlen oder Informationen bildlich zeigt",
+        "tr": "grafik, çizim",
+        "en": "chart, graph, graphic",
+        "uk": "графік, діаграма, графіка",
+        "ar": "رسم بياني، مخطّط",
+        "it": "grafico, grafica"
+      },
+      "synonyms": [
+        "das Diagramm",
+        "das Schaubild",
+        "die Abbildung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Grafik zeigt die Entwicklung der Preise in den letzten zehn Jahren.",
+        "tr": "Grafik, son on yıldaki fiyat gelişimini gösteriyor.",
+        "en": "The chart shows how prices have developed over the last ten years.",
+        "uk": "Графік показує динаміку цін за останні десять років.",
+        "ar": "يُظهر الرسم البياني تطوّر الأسعار في السنوات العشر الأخيرة.",
+        "it": "Il grafico mostra l'andamento dei prezzi negli ultimi dieci anni."
+      },
+      "note": "auch: die Graphik"
+    },
+    {
+      "id": "wiedergeben",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "wiedergeben",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "gibt wieder",
+        "praeteritum": "gab wieder",
+        "perfekt": "hat wiedergegeben"
+      },
+      "meaning": {
+        "de": "Mit eigenen Worten sagen, was man gehört oder gelesen hat; etwas zurückgeben",
+        "tr": "aktarmak, yeniden anlatmak; geri vermek",
+        "en": "to reproduce, to render, to recount; to give back",
+        "uk": "передавати, відтворювати; повертати",
+        "ar": "ينقل، يعيد سرد؛ يُرجع",
+        "it": "riportare, riprodurre; restituire"
+      },
+      "synonyms": [
+        "schildern",
+        "zusammenfassen",
+        "zurückgeben"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "example": {
+        "de": "Geben Sie den Inhalt des Textes in eigenen Worten wieder.",
+        "tr": "Metnin içeriğini kendi sözcüklerinizle aktarın.",
+        "en": "Reproduce the content of the text in your own words.",
+        "uk": "Передайте зміст тексту своїми словами.",
+        "ar": "انقل مضمون النص بكلماتك الخاصة.",
+        "it": "Riporti il contenuto del testo con parole sue."
+      },
+      "note": "etwas (Akk.) wiedergeben; jemandem (Dat.) etwas (Akk.) wiedergeben = zurückgeben; trennbar; die Wiedergabe"
+    },
+    {
+      "id": "urlaubsgesuch",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Urlaubsgesuch",
+      "type": "noun",
+      "article": "das",
+      "plural": "Urlaubsgesuche",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein schriftlicher Antrag, mit dem man beim Arbeitgeber um Urlaub bittet",
+        "tr": "izin talebi, izin dilekçesi",
+        "en": "leave request, holiday request",
+        "uk": "заява на відпустку",
+        "ar": "طلب إجازة",
+        "it": "richiesta di ferie"
+      },
+      "synonyms": [
+        "der Urlaubsantrag"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Bitte reichen Sie Ihr Urlaubsgesuch mindestens vier Wochen vorher ein.",
+        "tr": "Lütfen izin talebinizi en az dört hafta önceden verin.",
+        "en": "Please submit your leave request at least four weeks in advance.",
+        "uk": "Будь ласка, подайте заяву на відпустку щонайменше за чотири тижні.",
+        "ar": "يُرجى تقديم طلب الإجازة قبل أربعة أسابيع على الأقل.",
+        "it": "La preghiamo di presentare la richiesta di ferie con almeno quattro settimane di anticipo."
+      },
+      "note": "ein Urlaubsgesuch einreichen / genehmigen / ablehnen; häufiger: der Urlaubsantrag"
+    },
+    {
+      "id": "unterweisung",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Unterweisung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Unterweisungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Erklärung, in der jemand lernt, wie er etwas richtig und sicher macht, z. B. am Arbeitsplatz",
+        "tr": "talimat, eğitim, bilgilendirme (iş güvenliği vb.)",
+        "en": "instruction, briefing, training",
+        "uk": "інструктаж, настанова",
+        "ar": "إرشاد، تعليمات، تدريب توجيهي",
+        "it": "istruzione, addestramento, formazione"
+      },
+      "synonyms": [
+        "die Einweisung",
+        "die Schulung",
+        "die Anleitung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Alle neuen Mitarbeiter bekommen eine Unterweisung zur Arbeitssicherheit.",
+        "tr": "Tüm yeni çalışanlar iş güvenliği eğitimi alır.",
+        "en": "All new employees receive a briefing on occupational safety.",
+        "uk": "Усі нові працівники проходять інструктаж з охорони праці.",
+        "ar": "يتلقّى جميع الموظفين الجدد تدريبًا توجيهيًا حول السلامة المهنية.",
+        "it": "Tutti i nuovi dipendenti ricevono una formazione sulla sicurezza sul lavoro."
+      },
+      "note": "die Unterweisung in etwas (Dat.); Verb: jemanden (Akk.) in etwas (Dat.) unterweisen"
+    },
+    {
+      "id": "abhaken",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "abhaken",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "hakt ab",
+        "praeteritum": "hakte ab",
+        "perfekt": "hat abgehakt"
+      },
+      "meaning": {
+        "de": "Etwas auf einer Liste mit einem Haken als erledigt markieren; etwas als beendet betrachten",
+        "tr": "(listede) işaretlemek, tik atmak; kapanmış saymak",
+        "en": "to tick off, to check off; to put behind one",
+        "uk": "відмічати галочкою; вважати завершеним",
+        "ar": "يؤشّر بعلامة (صح)، يعتبر الأمر منتهيًا",
+        "it": "spuntare; considerare chiuso"
+      },
+      "synonyms": [
+        "ankreuzen",
+        "erledigen",
+        "abschließen"
+      ],
+      "antonyms": [
+        "offenlassen"
+      ],
+      "example": {
+        "de": "Ich habe schon drei Punkte auf meiner To-do-Liste abgehakt.",
+        "tr": "Yapılacaklar listemde şimdiden üç maddeyi işaretledim.",
+        "en": "I have already ticked off three items on my to-do list.",
+        "uk": "Я вже відмітив три пункти у своєму списку справ.",
+        "ar": "لقد أشّرت على ثلاثة بنود في قائمة مهامي بأنها منجزة.",
+        "it": "Ho già spuntato tre voci dalla mia lista di cose da fare."
+      },
+      "note": "etwas (Akk.) abhaken; trennbar; der Haken"
+    },
+    {
+      "id": "nervensaege",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Nervensäge",
+      "type": "noun",
+      "article": "die",
+      "plural": "Nervensägen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Person, die andere ständig stört und nervt (umgangssprachlich)",
+        "tr": "baş belası, sinir bozucu kimse",
+        "en": "pain in the neck, nuisance",
+        "uk": "зануда, причепа, надокучлива людина",
+        "ar": "شخص مزعج، مثير للأعصاب",
+        "it": "rompiscatole, scocciatore"
+      },
+      "synonyms": [
+        "der Quälgeist",
+        "der Störenfried"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Mein kleiner Bruder kann manchmal eine echte Nervensäge sein.",
+        "tr": "Küçük erkek kardeşim bazen gerçek bir baş belası olabiliyor.",
+        "en": "My little brother can be a real pain in the neck sometimes.",
+        "uk": "Мій молодший брат іноді буває справжнім занудою.",
+        "ar": "أخي الصغير قد يكون أحيانًا مزعجًا حقًّا.",
+        "it": "Il mio fratellino a volte sa essere un vero rompiscatole."
+      },
+      "note": "umgangssprachlich; für Männer und Frauen: die Nervensäge"
+    },
+    {
+      "id": "bauarbeiter",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Bauarbeiter",
+      "type": "noun",
+      "article": "der",
+      "plural": "Bauarbeiter",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Person, die beruflich auf einer Baustelle arbeitet",
+        "tr": "inşaat işçisi",
+        "en": "construction worker, builder",
+        "uk": "будівельник",
+        "ar": "عامل بناء",
+        "it": "operaio edile, muratore"
+      },
+      "synonyms": [
+        "der Arbeiter",
+        "der Handwerker"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Bauarbeiter beginnen jeden Morgen um sieben Uhr mit der Arbeit.",
+        "tr": "İnşaat işçileri her sabah saat yedide işe başlıyor.",
+        "en": "The construction workers start work at seven o'clock every morning.",
+        "uk": "Будівельники починають роботу щоранку о сьомій годині.",
+        "ar": "يبدأ عمّال البناء العمل كل صباح في الساعة السابعة.",
+        "it": "Gli operai edili iniziano a lavorare ogni mattina alle sette."
+      },
+      "note": "weiblich: die Bauarbeiterin"
+    },
+    {
+      "id": "festziehen",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "festziehen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "zieht fest",
+        "praeteritum": "zog fest",
+        "perfekt": "hat festgezogen"
+      },
+      "meaning": {
+        "de": "Etwas so stark ziehen oder drehen, dass es fest sitzt",
+        "tr": "sıkmak, sıkıştırmak (vida, düğüm)",
+        "en": "to tighten",
+        "uk": "затягувати, міцно закручувати",
+        "ar": "يشدّ، يُحكم الربط",
+        "it": "stringere, serrare"
+      },
+      "synonyms": [
+        "anziehen",
+        "festdrehen"
+      ],
+      "antonyms": [
+        "lösen",
+        "lockern"
+      ],
+      "example": {
+        "de": "Du musst die Schrauben am Regal noch festziehen.",
+        "tr": "Raftaki vidaları daha sıkman gerekiyor.",
+        "en": "You still have to tighten the screws on the shelf.",
+        "uk": "Тобі ще треба затягнути гвинти на полиці.",
+        "ar": "ما زال عليك أن تشدّ براغي الرفّ.",
+        "it": "Devi ancora stringere le viti dello scaffale."
+      },
+      "note": "etwas (Akk.) festziehen (eine Schraube, einen Knoten); trennbar"
+    },
+    {
+      "id": "schraube",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Schraube",
+      "type": "noun",
+      "article": "die",
+      "plural": "Schrauben",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein kleiner Metallstift mit Gewinde, den man in etwas hineindreht, um Teile zu befestigen",
+        "tr": "vida",
+        "en": "screw, bolt",
+        "uk": "гвинт, шуруп",
+        "ar": "برغي، مسمار لولبي",
+        "it": "vite"
+      },
+      "synonyms": [
+        "der Bolzen"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Für dieses Regal brauchst du acht Schrauben und einen Schraubenzieher.",
+        "tr": "Bu raf için sekiz vidaya ve bir tornavidaya ihtiyacın var.",
+        "en": "For this shelf you need eight screws and a screwdriver.",
+        "uk": "Для цієї полиці тобі потрібні вісім гвинтів і викрутка.",
+        "ar": "تحتاج لهذا الرفّ إلى ثمانية براغٍ ومفكّ.",
+        "it": "Per questo scaffale ti servono otto viti e un cacciavite."
+      },
+      "note": "eine Schraube anziehen / festziehen / lösen; Verb: schrauben"
+    },
+    {
+      "id": "einschlagen",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "einschlagen",
+      "type": "verb",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "forms": {
+        "praesens": "schlägt ein",
+        "praeteritum": "schlug ein",
+        "perfekt": "hat eingeschlagen"
+      },
+      "meaning": {
+        "de": "Etwas mit Schlägen in etwas hineintreiben; etwas durch Schlagen kaputt machen; eine Richtung wählen",
+        "tr": "çakmak (çivi); kırmak (cam); (yol, yön) tutmak; (yıldırım) düşmek",
+        "en": "to hammer in, to drive in; to smash; to take (a path); to strike (lightning)",
+        "uk": "забивати; розбивати; обирати (шлях); ударяти (про блискавку)",
+        "ar": "يدقّ (مسمارًا)؛ يحطّم؛ يسلك (طريقًا)؛ يضرب (البرق)",
+        "it": "piantare, conficcare; sfondare; imboccare (una strada); cadere (fulmine)"
+      },
+      "synonyms": [
+        "hineinschlagen",
+        "einhämmern",
+        "zertrümmern"
+      ],
+      "antonyms": [
+        "herausziehen"
+      ],
+      "example": {
+        "de": "Er hat einen Nagel in die Wand eingeschlagen, um das Bild aufzuhängen.",
+        "tr": "Resmi asmak için duvara bir çivi çaktı.",
+        "en": "He hammered a nail into the wall to hang up the picture.",
+        "uk": "Він забив цвях у стіну, щоб повісити картину.",
+        "ar": "دقّ مسمارًا في الحائط ليعلّق الصورة.",
+        "it": "Ha piantato un chiodo nel muro per appendere il quadro."
+      },
+      "note": "etwas (Akk.) in etwas (Akk.) einschlagen; einen Weg / eine Laufbahn einschlagen; der Blitz schlägt in etwas (Akk.) ein; trennbar"
+    },
+    {
+      "id": "sammlung",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Sammlung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Sammlungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Viele Dinge der gleichen Art, die jemand zusammengetragen hat; auch: das Sammeln von Geld oder Sachen",
+        "tr": "koleksiyon, derleme; toplama (bağış)",
+        "en": "collection",
+        "uk": "колекція, збірка; збір",
+        "ar": "مجموعة؛ جمع (تبرعات)",
+        "it": "collezione, raccolta"
+      },
+      "synonyms": [
+        "die Kollektion",
+        "die Zusammenstellung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Das Museum zeigt eine große Sammlung moderner Kunst.",
+        "tr": "Müze büyük bir modern sanat koleksiyonu sergiliyor.",
+        "en": "The museum is showing a large collection of modern art.",
+        "uk": "Музей показує велику колекцію сучасного мистецтва.",
+        "ar": "يعرض المتحف مجموعة كبيرة من الفن الحديث.",
+        "it": "Il museo espone una grande collezione di arte moderna."
+      },
+      "note": "Verb: sammeln"
+    },
+    {
+      "id": "heizung",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Heizung",
+      "type": "noun",
+      "article": "die",
+      "plural": "Heizungen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Anlage oder ein Gerät, das Räume warm macht",
+        "tr": "kalorifer, ısıtma sistemi",
+        "en": "heating, radiator",
+        "uk": "опалення, батарея",
+        "ar": "تدفئة، مدفأة",
+        "it": "riscaldamento, termosifone"
+      },
+      "synonyms": [
+        "der Heizkörper",
+        "die Heizanlage"
+      ],
+      "antonyms": [
+        "die Klimaanlage",
+        "die Kühlung"
+      ],
+      "example": {
+        "de": "Im Winter drehen wir die Heizung im Büro schon morgens auf.",
+        "tr": "Kışın bürodaki kaloriferi daha sabahtan açıyoruz.",
+        "en": "In winter we turn the heating on in the office first thing in the morning.",
+        "uk": "Узимку ми вмикаємо опалення в офісі вже зранку.",
+        "ar": "في الشتاء نشغّل التدفئة في المكتب منذ الصباح.",
+        "it": "D'inverno accendiamo il riscaldamento in ufficio già di mattina."
+      },
+      "note": "die Heizung aufdrehen / herunterdrehen / abstellen; Verb: heizen"
+    },
+    {
+      "id": "umfrage",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Umfrage",
+      "type": "noun",
+      "article": "die",
+      "plural": "Umfragen",
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Befragung vieler Menschen, um ihre Meinung zu einem Thema zu erfahren",
+        "tr": "anket",
+        "en": "survey, poll",
+        "uk": "опитування",
+        "ar": "استطلاع رأي، استبيان",
+        "it": "sondaggio, indagine"
+      },
+      "synonyms": [
+        "die Befragung",
+        "die Erhebung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Laut einer Umfrage arbeiten viele Menschen gern im Homeoffice.",
+        "tr": "Bir ankete göre birçok insan evden çalışmayı seviyor.",
+        "en": "According to a survey, many people like working from home.",
+        "uk": "Згідно з опитуванням, багато людей охоче працюють з дому.",
+        "ar": "وفقًا لاستطلاع رأي، يحبّ كثير من الناس العمل من المنزل.",
+        "it": "Secondo un sondaggio, molte persone lavorano volentieri da casa."
+      },
+      "note": "eine Umfrage zu etwas (Dat.) / unter Personen (Dat.) durchführen"
+    },
+    {
+      "id": "absicht",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Absicht",
+      "type": "noun",
+      "article": "die",
+      "plural": "Absichten",
+      "reflexive": false,
+      "meaning": {
+        "de": "Das, was jemand bewusst tun oder erreichen will",
+        "tr": "niyet, amaç, kasıt",
+        "en": "intention, purpose",
+        "uk": "намір",
+        "ar": "نيّة، قصد",
+        "it": "intenzione, proposito"
+      },
+      "synonyms": [
+        "das Vorhaben",
+        "der Plan",
+        "das Ziel"
+      ],
+      "antonyms": [
+        "der Zufall",
+        "das Versehen"
+      ],
+      "example": {
+        "de": "Ich habe das nicht mit Absicht gemacht, es war ein Versehen.",
+        "tr": "Bunu kasten yapmadım, bir yanlışlıktı.",
+        "en": "I didn't do that on purpose, it was a mistake.",
+        "uk": "Я зробив це не навмисно, це була помилка.",
+        "ar": "لم أفعل ذلك عن قصد، كان خطأً غير مقصود.",
+        "it": "Non l'ho fatto apposta, è stata una svista."
+      },
+      "note": "die Absicht haben, etwas zu tun; mit Absicht = absichtlich; Verb: beabsichtigen"
+    },
+    {
+      "id": "ueberlaufschutz",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Überlaufschutz",
+      "type": "noun",
+      "article": "der",
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Eine Vorrichtung, die verhindert, dass Flüssigkeit über den Rand eines Behälters läuft",
+        "tr": "taşma koruması, taşma emniyeti",
+        "en": "overflow protection",
+        "uk": "захист від переливання",
+        "ar": "حماية من الانسكاب، واقٍ من الفيضان",
+        "it": "protezione antitrabocco"
+      },
+      "synonyms": [
+        "die Überlaufsicherung"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Die Waschmaschine hat einen Überlaufschutz, damit kein Wasser ausläuft.",
+        "tr": "Çamaşır makinesinde su taşmasın diye taşma koruması var.",
+        "en": "The washing machine has overflow protection so that no water leaks out.",
+        "uk": "Пральна машина має захист від переливання, щоб вода не витікала.",
+        "ar": "الغسّالة مزوّدة بحماية من الانسكاب حتى لا يتسرّب الماء.",
+        "it": "La lavatrice ha una protezione antitrabocco, in modo che l'acqua non fuoriesca."
+      },
+      "note": "der Überlauf + der Schutz"
+    },
+    {
+      "id": "im-griff-haben",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "im Griff haben",
+      "type": "phrase",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Etwas gut kontrollieren und damit ohne Probleme umgehen können",
+        "tr": "kontrol altında tutmak, hâkim olmak",
+        "en": "to have under control, to have a grip on",
+        "uk": "тримати під контролем, володіти ситуацією",
+        "ar": "يسيطر على، يُحكم قبضته على",
+        "it": "avere sotto controllo, avere in pugno"
+      },
+      "synonyms": [
+        "kontrollieren",
+        "beherrschen",
+        "meistern"
+      ],
+      "antonyms": [
+        "die Kontrolle verlieren"
+      ],
+      "example": {
+        "de": "Keine Sorge, wir haben die Situation im Griff.",
+        "tr": "Merak etmeyin, durum kontrolümüz altında.",
+        "en": "Don't worry, we have the situation under control.",
+        "uk": "Не хвилюйтеся, ми тримаємо ситуацію під контролем.",
+        "ar": "لا تقلق، الوضع تحت سيطرتنا.",
+        "it": "Non si preoccupi, abbiamo la situazione sotto controllo."
+      },
+      "note": "etwas (Akk.) / jemanden (Akk.) im Griff haben; etwas (Akk.) in den Griff bekommen = unter Kontrolle bringen"
+    },
+    {
+      "id": "speicherbar",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "speicherbar",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "So, dass man es speichern oder aufbewahren kann",
+        "tr": "kaydedilebilir, depolanabilir",
+        "en": "storable, saveable",
+        "uk": "такий, що можна зберегти",
+        "ar": "قابل للحفظ، قابل للتخزين",
+        "it": "memorizzabile, salvabile"
+      },
+      "synonyms": [
+        "abspeicherbar"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Bei dieser Kaffeemaschine sind bis zu vier Getränke speicherbar.",
+        "tr": "Bu kahve makinesinde dört içeceğe kadar kayıt yapılabiliyor.",
+        "en": "With this coffee machine, up to four drinks can be saved.",
+        "uk": "У цій кавоварці можна зберегти до чотирьох напоїв.",
+        "ar": "في آلة القهوة هذه يمكن حفظ ما يصل إلى أربعة مشروبات.",
+        "it": "In questa macchina da caffè si possono memorizzare fino a quattro bevande."
+      },
+      "note": "speichern + -bar (= man kann es speichern)"
+    },
+    {
+      "id": "milchaufschaeumer",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Milchaufschäumer",
+      "type": "noun",
+      "article": "der",
+      "plural": "Milchaufschäumer",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Gerät, mit dem man aus Milch Schaum macht, z. B. für Cappuccino",
+        "tr": "süt köpürtücü",
+        "en": "milk frother",
+        "uk": "спінювач молока",
+        "ar": "جهاز رغوة الحليب",
+        "it": "montalatte"
+      },
+      "synonyms": [],
+      "antonyms": [],
+      "example": {
+        "de": "Mit dem Milchaufschäumer mache ich mir jeden Morgen einen Cappuccino.",
+        "tr": "Süt köpürtücüyle her sabah kendime bir cappuccino yapıyorum.",
+        "en": "I make myself a cappuccino every morning with the milk frother.",
+        "uk": "За допомогою спінювача молока я щоранку готую собі капучино.",
+        "ar": "أحضّر لنفسي كل صباح كابتشينو بجهاز رغوة الحليب.",
+        "it": "Con il montalatte mi preparo un cappuccino ogni mattina."
+      },
+      "note": "die Milch + aufschäumen"
+    },
+    {
+      "id": "grosszuegig",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "großzügig",
+      "type": "adjective",
+      "article": null,
+      "plural": null,
+      "reflexive": false,
+      "meaning": {
+        "de": "Gern und viel gebend; auch: mit viel Platz",
+        "tr": "cömert; ferah, geniş",
+        "en": "generous; spacious",
+        "uk": "щедрий; просторий",
+        "ar": "كريم، سخي؛ واسع",
+        "it": "generoso; ampio, spazioso"
+      },
+      "synonyms": [
+        "spendabel",
+        "freigebig",
+        "weiträumig"
+      ],
+      "antonyms": [
+        "geizig",
+        "kleinlich"
+      ],
+      "example": {
+        "de": "Die Firma hat den Mitarbeitern eine großzügige Prämie gezahlt.",
+        "tr": "Şirket çalışanlara cömert bir prim ödedi.",
+        "en": "The company paid the employees a generous bonus.",
+        "uk": "Фірма виплатила працівникам щедру премію.",
+        "ar": "دفعت الشركة للموظفين مكافأة سخية.",
+        "it": "L'azienda ha pagato ai dipendenti un premio generoso."
+      },
+      "note": "großzügig gegenüber jemandem (Dat.) sein; die Großzügigkeit"
+    },
+    {
+      "id": "beamer",
+      "source": "notes",
+      "date": "2026-12-03",
+      "word": "Beamer",
+      "type": "noun",
+      "article": "der",
+      "plural": "Beamer",
+      "reflexive": false,
+      "meaning": {
+        "de": "Ein Gerät, das Bilder oder Präsentationen vom Computer groß an eine Wand wirft",
+        "tr": "projektör, projeksiyon cihazı",
+        "en": "projector, video projector",
+        "uk": "проєктор",
+        "ar": "جهاز عرض، بروجكتور",
+        "it": "videoproiettore"
+      },
+      "synonyms": [
+        "der Projektor",
+        "der Videoprojektor"
+      ],
+      "antonyms": [],
+      "example": {
+        "de": "Für die Präsentation brauchen wir einen Beamer und einen Laptop.",
+        "tr": "Sunum için bir projektöre ve bir dizüstü bilgisayara ihtiyacımız var.",
+        "en": "For the presentation we need a projector and a laptop.",
+        "uk": "Для презентації нам потрібні проєктор і ноутбук.",
+        "ar": "نحتاج للعرض التقديمي إلى جهاز عرض وحاسوب محمول.",
+        "it": "Per la presentazione ci servono un videoproiettore e un portatile."
+      },
+      "note": "Scheinanglizismus: auf Englisch „projector“"
     }
   ]
 }
